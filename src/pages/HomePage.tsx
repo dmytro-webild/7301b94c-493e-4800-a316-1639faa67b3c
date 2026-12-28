@@ -49,7 +49,7 @@ export default function HomePage() {
               imageAlt: "hand using computer mouse on grass"
             },
             {
-              imageSrc: "https://img.b2bpic.net/free-photo/business-owner-exchanging-ideas-with-realtor-contractor-office-tour_482257-100340.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/business-owner-exchanging-ideas-with-realtor-contractor-office-tour_482257-100340.jpg?_wi=1",
               imageAlt: "Business owner exchanging ideas with realtor and contractor during office tour"
             },
             {
@@ -302,7 +302,7 @@ export default function HomePage() {
           }}
           note="Our team will review your specs and reply within 24 hours."
           successText="Your inquiry has been received. We will contact you soon."
-          imageSrc="https://img.b2bpic.net/free-photo/business-owner-exchanging-ideas-with-realtor-contractor-office-tour_482257-100340.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/business-owner-exchanging-ideas-with-realtor-contractor-office-tour_482257-100340.jpg?_wi=2"
           imageAlt="Business owner exchanging ideas with realtor and contractor during office tour"
           sendingText="Sending..."
           errorText="Unable to send. Please check your details."
