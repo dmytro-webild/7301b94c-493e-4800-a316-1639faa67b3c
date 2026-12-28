@@ -1,313 +1,408 @@
-import HeroBadgeCentered from "@/components/sections/hero/HeroBadgeCentered";
-import GalleryGlassScroll from "@/components/sections/gallery/GalleryGlassScroll";
-import AboutCompareLists from "@/components/sections/about/AboutCompareLists";
-import FeaturesStackedGlass from "@/components/sections/features/FeaturesStackedGlass";
-import FeaturesIconBento from "@/components/sections/features/FeaturesIconBento";
-import TestimonialLogoCarousel from "@/components/sections/testimonial/TestimonialLogoCarousel";
-import ContactFormGlassPhoto from "@/components/sections/contact/ContactFormGlassPhoto";
-import StrandField from "@/components/kit/StrandField";
-import LoaderStrandRing from "@/components/loaders/LoaderStrandRing";
-import { Clock, Cog, Globe, Layers, Navigation, Radio, ShieldCheck, ShoppingBag, ShoppingCart, Terminal, Trees, Users } from "lucide-react";
+import { Link } from "react-router-dom";
+import { ArrowRight, ArrowUpRight } from "lucide-react";
+import { motion, useReducedMotion } from "motion/react";
+import Reveal from "@/components/kit/Reveal";
+import ParallaxImage from "@/components/ui/ParallaxImage";
+import CtaBanner from "@/components/ui/CtaBanner";
+import {
+  APPROACH_STEPS,
+  AUDIENCES,
+  COMPANY,
+  HERO_IMAGE,
+  PROJECTS,
+  SERVICES,
+} from "@/data/siteData";
+
+const featuredProjects = PROJECTS.filter((project) => project.featured);
 
 export default function HomePage() {
+  const reduce = useReducedMotion();
+
   return (
     <>
-      <StrandField
+      {/* Hero Section */}
+      <section
+        id="hero"
+        data-section="hero"
+        data-webild-section="Hero"
+        className="relative bg-[#FFFFFF] pt-14 pb-16 lg:pt-24 lg:pb-24"
+      >
+        <div className="mx-auto w-[var(--container)]">
+          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end lg:gap-12">
+            <div className="lg:col-span-9">
+              <motion.p
+                initial={reduce ? false : { opacity: 0, y: 10 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.6, ease: [0.16, 1, 0.3, 1] }}
+                className="text-[length:var(--text-label)] font-medium uppercase tracking-[0.18em] text-[#777777]"
+              >
+                {COMPANY.tagline}
+              </motion.p>
 
-      />
+              <motion.h1
+                initial={reduce ? false : { opacity: 0, y: 20 }}
+                animate={{ opacity: 1, y: 0 }}
+                transition={{ duration: 0.85, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
+                className="mt-6 max-w-[14ch] text-[length:var(--text-display)] font-medium leading-[1.02] tracking-[-0.04em] text-[#000000]"
+              >
+                {COMPANY.heroHeadline}
+              </motion.h1>
+            </div>
 
-      <LoaderStrandRing
-        brand="CEFABEX INNOVATIONS"
-        introDelay={1.4}
-      />
+            <motion.div
+              initial={reduce ? false : { opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.8, delay: 0.2, ease: [0.16, 1, 0.3, 1] }}
+              className="flex flex-col items-start gap-6 lg:col-span-3 lg:pb-2"
+            >
+              <p className="text-[length:var(--text-body)] leading-relaxed text-[#777777]">
+                Software, hardware, AI, and brand systems engineered with precision for lasting impact.
+              </p>
+              <div className="flex flex-wrap items-center gap-3">
+                <Link
+                  to="/contact"
+                  className="btn-primary h-11 rounded-[var(--radius-button)] px-5 text-[length:var(--text-small)]"
+                >
+                  <span>Start Your Project</span>
+                  <ArrowUpRight className="size-4" strokeWidth={1.75} aria-hidden="true" />
+                </Link>
+                <Link
+                  to="/portfolio"
+                  className="btn-secondary h-11 rounded-[var(--radius-button)] px-5 text-[length:var(--text-small)]"
+                >
+                  Explore Work
+                </Link>
+              </div>
+            </motion.div>
+          </div>
 
-      <div id="hero" data-webild-section="HeroBadgeCentered" data-webild-section-id="HeroBadgeCentered-1" data-section="hero">
-        <HeroBadgeCentered
-          introDelay={1.4}
-          badge={{
-            label: "Global",
-            text: "Hardware, software, and AI solutions",
-            href: "#services"
-          }}
-          title="Ideas Have Potential. We Make Them Reality."
-          description="BUILD. REACH. GROW. Cefabex Innovations bridges hardware, AI, and software into real-world results."
-          primaryButton={{
-            text: "Start Your Project",
-            href: "#contact"
-          }}
-          secondaryButton={{
-            text: "View Services",
-            href: "#services"
-          }}
-          images={[
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/gray-concrete-building-with-lights_250224-75.jpg",
-              imageAlt: "modern gray concrete building exterior"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/laptop-nature-concept_23-2150246076.jpg",
-              imageAlt: "hand using computer mouse on grass"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/business-owner-exchanging-ideas-with-realtor-contractor-office-tour_482257-100340.jpg?_wi=1",
-              imageAlt: "Business owner exchanging ideas with realtor and contractor during office tour"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/businesswoman-engaging-planning-session-with-realtor-contractor_482257-91033.jpg",
-              imageAlt: "Businesswoman engaging in a planning session with a realtor and contractor"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/two-women-professional-architects-holding-blueprints-colleagues-holding-laptop-looking-construction-plans-group-focused-architectural-engineers-analyzing-white-foam-scale-model_482257-30252.jpg",
-              imageAlt: "Two women professional architects holding blueprints next to colleagues holding laptop looking at construction plans. Group of focused architectural engineers analyzing white foam scale model."
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/team-architects-analyzing-building-model-plan-construction-layout-blueprints-paper-architectural-people-working-with-maquette-design-structure-project-development_482257-38840.jpg",
-              imageAlt: "Team of architects analyzing building model to plan construction layout and blueprints on paper. Architectural people working with maquette to design structure and project development."
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/corporate-clients-real-estate-agent-negotiating-leasing-contract_482257-91413.jpg",
-              imageAlt: "Corporate clients and a real estate agent negotiating a leasing contract"
-            },
-            {
-              imageSrc: "https://img.b2bpic.net/free-photo/business-professionals-real-estate-agent-evaluating-detailed-blueprints_482257-95865.jpg",
-              imageAlt: "Business professionals and real estate agent evaluating detailed blueprints"
-            }
-          ]}
-        />
-      </div>
+          <motion.div
+            initial={reduce ? false : { opacity: 0, y: 24 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ duration: 1, delay: 0.28, ease: [0.16, 1, 0.3, 1] }}
+            className="mt-12 lg:mt-16"
+          >
+            <ParallaxImage
+              src={HERO_IMAGE.src}
+              alt={HERO_IMAGE.alt}
+              priority
+              offset={40}
+              className="aspect-[16/9] w-full rounded-[var(--radius-image)] border border-[#E5E5E5] lg:aspect-[21/9]"
+            />
+            <div className="mt-4 flex flex-wrap items-center justify-between gap-4 text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-[#777777]">
+              <span>{COMPANY.name}</span>
+              <span>Web · Apps · IoT & AI · Branding · Research</span>
+            </div>
+          </motion.div>
+        </div>
+      </section>
 
-      <div id="product" data-webild-section="GalleryGlassScroll" data-webild-section-id="GalleryGlassScroll-1" data-section="product" data-scene>
-        <GalleryGlassScroll
-          tag="Flagship Systems"
-          title="Engineering high-impact solutions"
-          titleMuted="across hardware and software."
-          items={[
-            {
-              icon: Users,
-              title: "Queue Management Systems",
-              description: "Optimising foot-traffic workflow and digital ticketing for enterprise operations.",
-              imageSrc: "https://img.b2bpic.net/free-photo/couple-interacting-with-each-other-check-counter_107420-85045.jpg",
-              imageAlt: "Couple interacting with each other at the check in counter"
-            },
-            {
-              icon: Trees,
-              title: "Registered Trees Platform",
-              description: "Environmental software registering and monitoring urban forestry networks.",
-              imageSrc: "https://img.b2bpic.net/free-photo/serious-pensive-woman-walking-park_1262-20394.jpg",
-              imageAlt: "Serious pensive woman walking in park"
-            },
-            {
-              icon: Cog,
-              title: "IoT Autonomous Rover",
-              description: "Custom robotics system fitted with precision robotic arms for automated tasks.",
-              imageSrc: "https://img.b2bpic.net/free-photo/robot-style-car-with-joystick_140725-9002.jpg",
-              imageAlt: "Robot style car with joystick"
-            },
-            {
-              icon: Navigation,
-              title: "Smart Assistive Mobility",
-              description: "Sensory-enabled smart walking stick providing haptic feedback for navigation.",
-              imageSrc: "https://img.b2bpic.net/free-photo/team-young-colleagues-having-meeting-cafe_273609-16139.jpg",
-              imageAlt: "Team of young colleagues having meeting at cafe"
-            },
-            {
-              icon: ShoppingCart,
-              title: "Enterprise E-Commerce Platforms",
-              description: "High-concurrency web architecture tailored for international retail brands.",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-woman-analysing-charts-laptop-start-up-business-meeting-room_482257-5026.jpg",
-              imageAlt: "Young woman analysing charts on laptop in start up business meeting room"
-            }
-          ]}
-        />
-      </div>
+      {/* Company Introduction */}
+      <section
+        id="intro"
+        data-section="intro"
+        data-webild-section="Introduction"
+        className="border-t border-[#E5E5E5] bg-[#F5F5F5] py-[var(--section-space)]"
+      >
+        <div className="mx-auto w-[var(--container)]">
+          <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
+            <div className="lg:col-span-4">
+              <Reveal variant="fade">
+                <p className="text-[length:var(--text-label)] font-medium uppercase tracking-[var(--label-tracking)] text-[#777777]">
+                  Introduction
+                </p>
+              </Reveal>
+            </div>
+            <div className="lg:col-span-8">
+              <Reveal
+                as="h2"
+                words="A multidisciplinary technology partner built to turn ambitious concepts into dependable systems."
+                stagger={0.03}
+                className="text-[length:var(--text-h2)] font-medium leading-[1.15] tracking-[-0.025em] text-[#111111]"
+              />
+              <Reveal variant="up" delay={0.14}>
+                <p className="mt-6 max-w-[44rem] text-[length:var(--text-body-lg)] leading-relaxed text-[#777777]">
+                  Founded in 2024 by S. Kamalesh, CEFABEX INNOVATIONS brings web engineering, custom applications, IoT hardware, applied AI, digital branding, and technical documentation into one focused practice.
+                </p>
+              </Reveal>
+              <Reveal variant="up" delay={0.22} className="mt-8">
+                <Link
+                  to="/about"
+                  className="group inline-flex items-center gap-2 border-b border-[#111111] pb-1 text-[length:var(--text-small)] font-medium text-[#111111] transition-colors hover:border-[#777777] hover:text-[#777777]"
+                >
+                  <span>Read Our Story & 7-Stage Journey</span>
+                  <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" strokeWidth={1.75} aria-hidden="true" />
+                </Link>
+              </Reveal>
+            </div>
+          </div>
+        </div>
+      </section>
 
-      <div id="about" data-webild-section="AboutCompareLists" data-webild-section-id="AboutCompareLists-1" data-section="about">
-        <AboutCompareLists
-          tag="Our Essence"
-          title="Conventional vendors fall short."
-          titleMuted="How Cefabex drives engineering clarity."
-          otherTitle="Standard agency"
-          otherItems={[
-            "Fragmented hardware and software teams",
-            "Off-the-shelf templates with zero innovation",
-            "Slow delivery cycles and delayed rollouts",
-            "No patent or research backing",
-            "Limited post-launch engineering support"
-          ]}
-          brandName="Cefabex"
-          brandIcon={Layers}
-          items={[
-            "Unified hardware engineering and AI development",
-            "Custom digital platforms built for scale",
-            "Proven track record with 100+ deliveries",
-            "Patented technology and research expertise",
-            "End-to-end lifecycle support and optimization"
-          ]}
-        />
-      </div>
+      {/* Services (Exactly 5) */}
+      <section
+        id="services"
+        data-section="services"
+        data-webild-section="Services"
+        className="border-t border-[#E5E5E5] bg-[#FFFFFF] py-[var(--section-space)]"
+      >
+        <div className="mx-auto w-[var(--container)]">
+          <div className="flex flex-col items-start justify-between gap-6 border-b border-[#E5E5E5] pb-10 lg:flex-row lg:items-end">
+            <div>
+              <Reveal variant="fade">
+                <p className="text-[length:var(--text-label)] font-medium uppercase tracking-[var(--label-tracking)] text-[#777777]">
+                  Capabilities
+                </p>
+              </Reveal>
+              <Reveal
+                as="h2"
+                words="Five Core Services"
+                stagger={0.05}
+                className="mt-4 text-[length:var(--text-h1)] font-medium tracking-[-0.03em] text-[#000000]"
+              />
+            </div>
+            <Reveal variant="fade" delay={0.1}>
+              <Link
+                to="/services"
+                className="btn-secondary h-11 rounded-[var(--radius-button)] px-5 text-[length:var(--text-small)]"
+              >
+                All Services
+              </Link>
+            </Reveal>
+          </div>
 
-      <div id="services" data-webild-section="FeaturesStackedGlass" data-webild-section-id="FeaturesStackedGlass-1" data-section="services" data-scene>
-        <FeaturesStackedGlass
-          tag="Expertise"
-          title="Multidisciplinary Solutions"
-          titleMuted="For Global Impact"
-          items={[
-            {
-              title: "Software Engineering",
-              description: "High-performance enterprise web platforms, custom applications, and cloud architecture built for scale.",
-              imageSrc: "https://img.b2bpic.net/free-photo/computer-screens-desk-advanced-server-hub_482257-112381.jpg",
-              imageAlt: "Computer screens on desk in advanced server hub",
-              button: {
-                text: "Start Project",
-                href: "#contact"
-              }
-            },
-            {
-              title: "IoT & AI Systems",
-              description: "Intelligent hardware integration, robotics control systems, smart walking sticks, and sensor arrays.",
-              imageSrc: "https://img.b2bpic.net/free-photo/robotic-arm-placing-chip-circuit-board_23-2152011751.jpg",
-              imageAlt: "Robotic arm placing a chip on a circuit board",
-              button: {
-                text: "Start Project",
-                href: "#contact"
-              }
-            },
-            {
-              title: "Digital Brand Tech",
-              description: "Strategic corporate branding, digital marketing ecosystems, and IEEE and ATS resume engineering.",
-              imageSrc: "https://img.b2bpic.net/free-photo/top-view-creative-workplace-with-drawing_23-2148563661.jpg",
-              imageAlt: "Top view creative workplace with drawing",
-              button: {
-                text: "Start Project",
-                href: "#contact"
-              }
-            }
-          ]}
-        />
-      </div>
+          <ul className="divide-y divide-[#E5E5E5]">
+            {SERVICES.map((service, index) => (
+              <li key={service.slug}>
+                <Reveal variant="up" delay={index * 0.05}>
+                  <Link
+                    to={`/services/${service.slug}`}
+                    className="group grid grid-cols-1 items-baseline gap-4 py-8 transition-colors duration-300 hover:bg-[#F5F5F5] sm:px-4 md:grid-cols-12 md:gap-6 lg:py-10"
+                  >
+                    <span className="text-[length:var(--text-label)] font-medium tracking-[var(--label-tracking)] text-[#777777] md:col-span-1">
+                      {service.number}
+                    </span>
+                    <h3 className="text-[length:var(--text-h2)] font-medium tracking-[-0.025em] text-[#111111] transition-transform duration-300 group-hover:translate-x-1 md:col-span-5">
+                      {service.title}
+                    </h3>
+                    <p className="text-[length:var(--text-body)] leading-relaxed text-[#777777] md:col-span-5">
+                      {service.summary}
+                    </p>
+                    <span className="inline-flex items-center justify-start md:col-span-1 md:justify-end">
+                      <ArrowUpRight
+                        className="size-5 text-[#111111] transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                        strokeWidth={1.5}
+                        aria-hidden="true"
+                      />
+                    </span>
+                  </Link>
+                </Reveal>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
 
-      <div id="features" data-webild-section="FeaturesIconBento" data-webild-section-id="FeaturesIconBento-1" data-section="features">
-        <FeaturesIconBento
-          tag="Our Work"
-          title="Innovations in Motion"
-          titleMuted="built for impact."
-          items={[
-            {
-              icon: Radio,
-              title: "Smart IoT Rover",
-              description: "Robotic hardware integration and autonomous control logic."
-            },
-            {
-              icon: ShoppingBag,
-              title: "E-Commerce Suite",
-              description: "Scalable retail platforms built for modern commerce."
-            },
-            {
-              icon: Clock,
-              title: "Queue Management",
-              description: "Efficient operational logic for streamining customer flow."
-            },
-            {
-              icon: ShieldCheck,
-              title: "Smart Walking Stick",
-              description: "Assistive tech innovation with integrated smart sensors."
-            },
-            {
-              icon: Trees,
-              title: "Registered Trees",
-              description: "Environmental management platform for digital tracking."
-            },
-            {
-              icon: Layers,
-              title: "Custom Experiential",
-              description: "High-end bespoke digital platforms and refined design."
-            }
-          ]}
-          imageSrc="https://img.b2bpic.net/free-photo/african-business-lady-standing-grey-background_171337-16083.jpg"
-          imageAlt="African business lady standing over grey background."
-          statement="Engineering solutions built to scale globally."
-          primaryButton={{
-            text: "Start Your Project",
-            href: "#contact"
-          }}
-        />
-      </div>
+      {/* Featured Real Projects */}
+      <section
+        id="portfolio"
+        data-section="portfolio"
+        data-webild-section="FeaturedProjects"
+        className="border-t border-[#E5E5E5] bg-[#FFFFFF] py-[var(--section-space)]"
+      >
+        <div className="mx-auto w-[var(--container)]">
+          <div className="flex flex-col items-start justify-between gap-6 pb-12 lg:flex-row lg:items-end">
+            <div>
+              <Reveal variant="fade">
+                <p className="text-[length:var(--text-label)] font-medium uppercase tracking-[var(--label-tracking)] text-[#777777]">
+                  Selected Work
+                </p>
+              </Reveal>
+              <Reveal
+                as="h2"
+                words="Featured Projects"
+                stagger={0.05}
+                className="mt-4 text-[length:var(--text-h1)] font-medium tracking-[-0.03em] text-[#000000]"
+              />
+            </div>
+            <Reveal variant="fade" delay={0.1}>
+              <Link
+                to="/portfolio"
+                className="group inline-flex items-center gap-2 border-b border-[#111111] pb-1 text-[length:var(--text-small)] font-medium text-[#111111] transition-colors hover:border-[#777777] hover:text-[#777777]"
+              >
+                <span>View Full Portfolio</span>
+                <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" strokeWidth={1.75} aria-hidden="true" />
+              </Link>
+            </Reveal>
+          </div>
 
-      <div id="testimonial" data-webild-section="TestimonialLogoCarousel" data-webild-section-id="TestimonialLogoCarousel-1" data-section="testimonial">
-        <TestimonialLogoCarousel
-          tag="Global Trust"
-          title="Validated by"
-          titleMuted="global partners."
-          secondaryButton={{
-            text: "Start Your Project",
-            href: "#contact"
-          }}
-          testimonials={[
-            {
-              quote: "Cefabex provided the technical rigour we needed. Their ability to handle both hardware and software is rare and highly effective.",
-              name: "Megan Morales",
-              role: "Client Success Lead",
-              company: "Apex Solutions",
-              icon: ShieldCheck
-            },
-            {
-              quote: "Their custom hardware and queue management software streamlined operational logistics across our distributed global facilities.",
-              name: "Callum Okafor",
-              role: "Enterprise Client",
-              company: "Vanguard",
-              icon: Terminal
-            },
-            {
-              quote: "Deploying Cefabex AI solutions transformed our data workflow with zero downtime during enterprise integration.",
-              name: "Holly Kelly",
-              role: "Technology Partner",
-              company: "Nexus Labs",
-              icon: Layers
-            },
-            {
-              quote: "Cefabex delivered an enterprise IoT platform with precision engineering and seamless technical execution.",
-              name: "Tyler Murphy",
-              role: "Innovation Client",
-              company: "Synthetix",
-              icon: Globe
-            }
-          ]}
-          labels={{
-            previous: "Previous",
-            next: "Next"
-          }}
-        />
-      </div>
+          <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:gap-12">
+            {featuredProjects.map((project, index) => (
+              <Reveal
+                key={project.slug}
+                variant="up"
+                delay={(index % 2) * 0.08}
+                className={index === 0 ? "md:col-span-2" : ""}
+              >
+                <Link
+                  to={`/portfolio/${project.slug}`}
+                  className="group block focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#000000]"
+                >
+                  <ParallaxImage
+                    src={project.imageSrc}
+                    alt={project.imageAlt}
+                    offset={28}
+                    className={
+                      index === 0
+                        ? "aspect-[16/9] w-full rounded-[var(--radius-image)] border border-[#E5E5E5] lg:aspect-[21/9]"
+                        : "aspect-[4/3] w-full rounded-[var(--radius-image)] border border-[#E5E5E5]"
+                    }
+                    imgClassName="group-hover:scale-[1.03]"
+                  />
+                  <div className="mt-5 flex items-start justify-between gap-4 border-b border-[#E5E5E5] pb-5">
+                    <div>
+                      <p className="text-[length:var(--text-label)] font-medium uppercase tracking-[var(--label-tracking)] text-[#777777]">
+                        {project.category} · {project.label}
+                      </p>
+                      <h3 className="mt-2 text-[length:var(--text-h3)] font-medium tracking-[-0.02em] text-[#111111]">
+                        {project.title}
+                      </h3>
+                      <p className="mt-2 max-w-[40rem] text-[length:var(--text-small)] leading-relaxed text-[#777777]">
+                        {project.summary}
+                      </p>
+                    </div>
+                    <ArrowUpRight
+                      className="mt-1 size-5 shrink-0 text-[#111111] transition-transform duration-300 group-hover:translate-x-1 group-hover:-translate-y-1"
+                      strokeWidth={1.5}
+                      aria-hidden="true"
+                    />
+                  </div>
+                </Link>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
 
-      <div id="contact" data-webild-section="ContactFormGlassPhoto" data-webild-section-id="ContactFormGlassPhoto-1" data-section="contact">
-        <ContactFormGlassPhoto
-          title="Start Your Project"
-          titleMuted="Turn potential into reality."
-          labels={{
-            firstName: "First name",
-            lastName: "Last name",
-            email: "Work email",
-            company: "Company name",
-            message: "Project details"
-          }}
-          placeholders={{
-            firstName: "Alex",
-            lastName: "Morgan",
-            email: "hello@example.com",
-            company: "Global Enterprise",
-            message: "Tell us about your upcoming technology initiative."
-          }}
-          primaryButton={{
-            text: "Contact Us"
-          }}
-          note="Our team will review your specs and reply within 24 hours."
-          successText="Your inquiry has been received. We will contact you soon."
-          imageSrc="https://img.b2bpic.net/free-photo/business-owner-exchanging-ideas-with-realtor-contractor-office-tour_482257-100340.jpg?_wi=2"
-          imageAlt="Business owner exchanging ideas with realtor and contractor during office tour"
-          sendingText="Sending..."
-          errorText="Unable to send. Please check your details."
-        />
-      </div>
+      {/* 3-Step Approach: Discover / Design / Deliver */}
+      <section
+        id="approach"
+        data-section="approach"
+        data-webild-section="Approach"
+        className="border-t border-[#E5E5E5] bg-[#F5F5F5] py-[var(--section-space)]"
+      >
+        <div className="mx-auto w-[var(--container)]">
+          <div className="max-w-[38rem]">
+            <Reveal variant="fade">
+              <p className="text-[length:var(--text-label)] font-medium uppercase tracking-[var(--label-tracking)] text-[#777777]">
+                Methodology
+              </p>
+            </Reveal>
+            <Reveal
+              as="h2"
+              words="A disciplined three-step approach."
+              stagger={0.045}
+              className="mt-4 text-[length:var(--text-h1)] font-medium tracking-[-0.03em] text-[#000000]"
+            />
+          </div>
+
+          <div className="mt-14 grid grid-cols-1 gap-px overflow-hidden rounded-[var(--radius-card)] border border-[#E5E5E5] bg-[#E5E5E5] md:grid-cols-3">
+            {APPROACH_STEPS.map((step, index) => (
+              <Reveal
+                key={step.number}
+                variant="up"
+                delay={index * 0.08}
+                className="flex h-full flex-col justify-between bg-[#FFFFFF] p-8 lg:p-10"
+              >
+                <div>
+                  <span className="text-[length:var(--text-label)] font-medium tracking-[var(--label-tracking)] text-[#777777]">
+                    {step.number}
+                  </span>
+                  <h3 className="mt-5 text-[length:var(--text-h2)] font-medium tracking-[-0.025em] text-[#000000]">
+                    {step.title}
+                  </h3>
+                  <p className="mt-4 text-[length:var(--text-body)] leading-relaxed text-[#777777]">
+                    {step.description}
+                  </p>
+                </div>
+
+                <ul className="mt-8 flex flex-col gap-2 border-t border-[#E5E5E5] pt-6">
+                  {step.outputs.map((output) => (
+                    <li key={output} className="text-[length:var(--text-small)] text-[#222222]">
+                      {output}
+                    </li>
+                  ))}
+                </ul>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* Audience Sections */}
+      <section
+        id="audiences"
+        data-section="audiences"
+        data-webild-section="Audiences"
+        className="border-t border-[#E5E5E5] bg-[#FFFFFF] py-[var(--section-space)]"
+      >
+        <div className="mx-auto w-[var(--container)]">
+          <div className="flex flex-col items-start justify-between gap-6 pb-14 lg:flex-row lg:items-end">
+            <div>
+              <Reveal variant="fade">
+                <p className="text-[length:var(--text-label)] font-medium uppercase tracking-[var(--label-tracking)] text-[#777777]">
+                  Who We Work With
+                </p>
+              </Reveal>
+              <Reveal
+                as="h2"
+                words="Structured for every stage of growth."
+                stagger={0.04}
+                className="mt-4 max-w-[18ch] text-[length:var(--text-h1)] font-medium tracking-[-0.03em] text-[#000000]"
+              />
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 gap-8 md:grid-cols-3 lg:gap-10">
+            {AUDIENCES.map((audience, index) => (
+              <Reveal
+                key={audience.title}
+                variant="up"
+                delay={index * 0.08}
+                className="flex h-full flex-col border-t border-[#111111] pt-6"
+              >
+                <span className="text-[length:var(--text-label)] font-medium tracking-[var(--label-tracking)] text-[#777777]">
+                  {audience.number}
+                </span>
+                <h3 className="mt-4 text-[length:var(--text-h2)] font-medium tracking-[-0.025em] text-[#000000]">
+                  {audience.title}
+                </h3>
+                <p className="mt-3 text-[length:var(--text-body)] leading-relaxed text-[#777777]">
+                  {audience.description}
+                </p>
+                <ul className="mt-6 flex flex-col gap-2 text-[length:var(--text-small)] text-[#222222]">
+                  {audience.engagements.map((item) => (
+                    <li key={item} className="border-b border-[#E5E5E5] pb-2">
+                      {item}
+                    </li>
+                  ))}
+                </ul>
+                <div className="mt-auto pt-6">
+                  <Link
+                    to={audience.linkTo}
+                    className="group inline-flex items-center gap-2 text-[length:var(--text-small)] font-medium text-[#111111] transition-colors hover:text-[#777777]"
+                  >
+                    <span>{audience.linkLabel}</span>
+                    <ArrowRight className="size-4 transition-transform duration-300 group-hover:translate-x-1" strokeWidth={1.75} aria-hidden="true" />
+                  </Link>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <CtaBanner surface="muted" />
     </>
   );
 }
