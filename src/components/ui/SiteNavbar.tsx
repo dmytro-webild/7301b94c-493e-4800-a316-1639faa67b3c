@@ -49,12 +49,12 @@ export default function SiteNavbar() {
             : "border-b border-transparent bg-[#FFFFFF]"
         }`}
       >
-        <nav aria-label="Main navigation" className="mx-auto flex h-[72px] w-[var(--container)] items-center justify-between gap-6">
+        <nav aria-label="Main navigation" className="mx-auto flex h-[72px] w-[var(--container)] items-center justify-between gap-3 sm:gap-6">
           <Link
             to="/"
             onClick={() => setMenuOpen(false)}
             aria-label="CEFABEX INNOVATIONS Home"
-            className="shrink-0 py-2 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#000000]"
+            className="min-w-0 shrink-0 py-1.5 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#000000]"
           >
             <Wordmark tone="dark" />
           </Link>
@@ -192,15 +192,36 @@ export default function SiteNavbar() {
                 <a href={COMPANY.emailHref} className="break-all transition-colors hover:text-[#000000]">
                   {COMPANY.email}
                 </a>
-                <a
-                  href={COMPANY.whatsappHref}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1 font-medium text-[#111111] transition-colors hover:text-[#000000]"
-                >
-                  <span>WhatsApp</span>
-                  <ArrowUpRight className="size-3.5" strokeWidth={1.75} aria-hidden="true" />
-                </a>
+                <p>{COMPANY.location}</p>
+                <div className="mt-1 flex flex-wrap items-center gap-x-4 gap-y-1.5">
+                  <a
+                    href={COMPANY.whatsappHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-medium text-[#111111] transition-colors hover:text-[#000000]"
+                  >
+                    <span>WhatsApp</span>
+                    <ArrowUpRight className="size-3.5" strokeWidth={1.75} aria-hidden="true" />
+                  </a>
+                  <a
+                    href={COMPANY.instagramHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-medium text-[#111111] transition-colors hover:text-[#000000]"
+                  >
+                    <span>{COMPANY.instagramHandle}</span>
+                    <ArrowUpRight className="size-3.5" strokeWidth={1.75} aria-hidden="true" />
+                  </a>
+                  <a
+                    href={COMPANY.youtubeHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1 font-medium text-[#111111] transition-colors hover:text-[#000000]"
+                  >
+                    <span>YouTube</span>
+                    <ArrowUpRight className="size-3.5" strokeWidth={1.75} aria-hidden="true" />
+                  </a>
+                </div>
               </div>
             </div>
           </motion.div>

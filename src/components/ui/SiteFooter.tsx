@@ -1,6 +1,5 @@
 import { Link } from "react-router-dom";
 import { ArrowUpRight } from "lucide-react";
-import Wordmark from "@/components/ui/Wordmark";
 import { COMPANY, NAV_ITEMS, SERVICES } from "@/data/siteData";
 
 export default function SiteFooter() {
@@ -14,8 +13,12 @@ export default function SiteFooter() {
       <div className="mx-auto w-[var(--container)] pt-20 pb-12 lg:pt-24 lg:pb-14">
         <div className="grid grid-cols-1 gap-14 border-b border-[#222222] pb-16 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-4">
-            <Link to="/" aria-label="CEFABEX INNOVATIONS Home" className="inline-block">
-              <Wordmark tone="light" />
+            <Link to="/" aria-label="CEFABEX INNOVATIONS Home" className="inline-block bg-transparent">
+              <img
+                src={COMPANY.fullLogoSrc}
+                alt="CEFABEX INNOVATIONS logo"
+                className="h-auto w-44 max-w-full bg-transparent object-contain sm:w-52"
+              />
             </Link>
             <p className="mt-5 text-[length:var(--text-label)] font-medium uppercase tracking-[0.14em] text-[#FFFFFF]">
               {COMPANY.tagline}
@@ -88,6 +91,29 @@ export default function SiteFooter() {
                     <ArrowUpRight className="size-3.5" strokeWidth={1.75} aria-hidden="true" />
                   </a>
                 </li>
+                <li>
+                  <a
+                    href={COMPANY.instagramHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-[#E5E5E5] transition-colors duration-200 hover:text-[#FFFFFF]"
+                  >
+                    <span>Instagram {COMPANY.instagramHandle}</span>
+                    <ArrowUpRight className="size-3.5" strokeWidth={1.75} aria-hidden="true" />
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={COMPANY.youtubeHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-1.5 text-[#E5E5E5] transition-colors duration-200 hover:text-[#FFFFFF]"
+                  >
+                    <span>YouTube: {COMPANY.youtubeName}</span>
+                    <ArrowUpRight className="size-3.5" strokeWidth={1.75} aria-hidden="true" />
+                  </a>
+                </li>
+                <li className="text-[#777777]">{COMPANY.location}</li>
                 <li className="pt-2">
                   <Link
                     to="/contact"
@@ -105,7 +131,7 @@ export default function SiteFooter() {
         <div className="flex flex-col items-start justify-between gap-4 pt-8 text-[length:var(--text-small)] text-[#777777] sm:flex-row sm:items-center">
           <p>{COMPANY.copyright}</p>
           <p className="text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)]">
-            Founded {COMPANY.foundedYear}
+            {COMPANY.location} · Est. {COMPANY.foundedYear}
           </p>
         </div>
       </div>

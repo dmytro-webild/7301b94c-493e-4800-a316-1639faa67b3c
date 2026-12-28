@@ -43,7 +43,7 @@ export default function HomePage() {
                 initial={reduce ? false : { opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.85, delay: 0.08, ease: [0.16, 1, 0.3, 1] }}
-                className="mt-6 max-w-[14ch] text-[length:var(--text-display)] font-medium leading-[1.02] tracking-[-0.04em] text-[#000000]"
+                className="mt-6 max-w-[18ch] text-[length:var(--text-display)] font-medium leading-[1.02] tracking-[-0.04em] text-[#000000]"
               >
                 {COMPANY.heroHeadline}
               </motion.h1>
@@ -122,7 +122,7 @@ export default function HomePage() {
               />
               <Reveal variant="up" delay={0.14}>
                 <p className="mt-6 max-w-[44rem] text-[length:var(--text-body-lg)] leading-relaxed text-[#777777]">
-                  Founded in 2024 by S. Kamalesh, CEFABEX INNOVATIONS brings web engineering, custom applications, IoT hardware, applied AI, digital branding, and technical documentation into one focused practice.
+                  Established in 2024, CEFABEX INNOVATIONS brings web engineering, custom applications, IoT hardware, applied AI, digital branding, and technical documentation into one focused practice.
                 </p>
               </Reveal>
               <Reveal variant="up" delay={0.22} className="mt-8">
@@ -284,7 +284,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* 3-Step Approach: Discover / Design / Deliver */}
+      {/* 3-Step Approach: Understand the Need / Build the Solution / Create the Impact */}
       <section
         id="approach"
         data-section="approach"
@@ -363,18 +363,18 @@ export default function HomePage() {
             </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-8 md:grid-cols-3 lg:gap-10">
+          <div className="grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3 lg:gap-x-10 lg:gap-y-12">
             {AUDIENCES.map((audience, index) => (
               <Reveal
                 key={audience.title}
                 variant="up"
-                delay={index * 0.08}
+                delay={(index % 3) * 0.06}
                 className="flex h-full flex-col border-t border-[#111111] pt-6"
               >
                 <span className="text-[length:var(--text-label)] font-medium tracking-[var(--label-tracking)] text-[#777777]">
                   {audience.number}
                 </span>
-                <h3 className="mt-4 text-[length:var(--text-h2)] font-medium tracking-[-0.025em] text-[#000000]">
+                <h3 className="mt-4 text-[length:var(--text-h3)] font-medium leading-[1.2] tracking-[-0.02em] text-[#000000]">
                   {audience.title}
                 </h3>
                 <p className="mt-3 text-[length:var(--text-body)] leading-relaxed text-[#777777]">

@@ -1,6 +1,6 @@
 import { useEffect, useId, useRef, useState } from "react";
 import { useSearchParams } from "react-router-dom";
-import { ArrowUpRight, Mail, MessageCircle, Phone } from "lucide-react";
+import { ArrowUpRight, Instagram, Mail, MapPin, MessageCircle, Phone, Youtube } from "lucide-react";
 import Reveal from "@/components/kit/Reveal";
 import PageHeader from "@/components/ui/PageHeader";
 import { useSiteForm } from "@/components/kit/submitForm";
@@ -105,12 +105,70 @@ export default function ContactPage() {
                           WhatsApp
                         </p>
                         <p className="mt-1 text-[length:var(--text-body)] font-medium text-[#000000]">
-                          Message on WhatsApp
+                          {COMPANY.phone}
                         </p>
                       </div>
                     </div>
                     <ArrowUpRight className="size-4 text-[#777777] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#000000]" strokeWidth={1.75} aria-hidden="true" />
                   </a>
+
+                  <a
+                    href={COMPANY.instagramHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex items-center justify-between gap-4 py-6 transition-colors hover:bg-[#F5F5F5] sm:px-3"
+                  >
+                    <div className="flex items-center gap-4">
+                      <span className="flex size-10 shrink-0 items-center justify-center rounded-full border border-[#E5E5E5] bg-[#FFFFFF] text-[#111111]">
+                        <Instagram className="size-4" strokeWidth={1.75} aria-hidden="true" />
+                      </span>
+                      <div>
+                        <p className="text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-[#777777]">
+                          Instagram
+                        </p>
+                        <p className="mt-1 text-[length:var(--text-body)] font-medium text-[#000000]">
+                          {COMPANY.instagramHandle}
+                        </p>
+                      </div>
+                    </div>
+                    <ArrowUpRight className="size-4 text-[#777777] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#000000]" strokeWidth={1.75} aria-hidden="true" />
+                  </a>
+
+                  <a
+                    href={COMPANY.youtubeHref}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex items-center justify-between gap-4 py-6 transition-colors hover:bg-[#F5F5F5] sm:px-3"
+                  >
+                    <div className="flex items-center gap-4">
+                      <span className="flex size-10 shrink-0 items-center justify-center rounded-full border border-[#E5E5E5] bg-[#FFFFFF] text-[#111111]">
+                        <Youtube className="size-4" strokeWidth={1.75} aria-hidden="true" />
+                      </span>
+                      <div>
+                        <p className="text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-[#777777]">
+                          YouTube
+                        </p>
+                        <p className="mt-1 text-[length:var(--text-body)] font-medium text-[#000000]">
+                          {COMPANY.youtubeName}
+                        </p>
+                      </div>
+                    </div>
+                    <ArrowUpRight className="size-4 text-[#777777] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 group-hover:text-[#000000]" strokeWidth={1.75} aria-hidden="true" />
+                  </a>
+
+                  <div className="flex items-center gap-4 py-6 sm:px-3">
+                    <span className="flex size-10 shrink-0 items-center justify-center rounded-full border border-[#E5E5E5] bg-[#FFFFFF] text-[#111111]">
+                      <MapPin className="size-4" strokeWidth={1.75} aria-hidden="true" />
+                    </span>
+                    <div>
+                      <p className="text-[length:var(--text-label)] uppercase tracking-[var(--label-tracking)] text-[#777777]">
+                        Location
+                      </p>
+                      <p className="mt-1 text-[length:var(--text-body)] font-medium text-[#000000]">
+                        {COMPANY.location}
+                      </p>
+                    </div>
+                  </div>
                 </div>
               </Reveal>
 

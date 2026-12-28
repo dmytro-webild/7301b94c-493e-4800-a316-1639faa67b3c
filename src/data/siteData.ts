@@ -92,14 +92,32 @@ export const COMPANY = {
   name: "CEFABEX INNOVATIONS",
   shortName: "CEFABEX",
   tagline: "BUILD. REACH. GROW.",
-  heroHeadline: "Ideas Have Potential. We Make Them Reality.",
-  phone: "+91 77081 99767",
-  phoneHref: "tel:+917708199767",
-  email: "cefabexinnovations@gmail.com",
-  emailHref: "mailto:cefabexinnovations@gmail.com",
-  whatsappHref: "https://wa.me/917708199767",
+  heroHeadline: "Ideas Have Potential. We Help Them Become Reality.",
+  phone: "+91 9600371766",
+  phoneHref: "tel:+919600371766",
+  email: "cefabex.cfb@gmail.com",
+  emailHref: "mailto:cefabex.cfb@gmail.com",
+  whatsappHref: "https://wa.me/919600371766",
+  instagramHandle: "@cefabex.cfb",
+  instagramHref: "https://www.instagram.com/cefabex.cfb/",
+  youtubeName: "Cefabex Innovations",
+  youtubeHref: "https://www.youtube.com/results?search_query=Cefabex+Innovations",
+  location: "Kanyakumari, Tamil Nadu",
+  emblemLogoSrc:
+    "https://storage.googleapis.com/webild/users/user_3O5kXIYlxvcRU0AG7VqhwAFBLnh/uploaded-1798476513224-fty975zi.png",
+  fullLogoSrc:
+    "https://storage.googleapis.com/webild/users/user_3O5kXIYlxvcRU0AG7VqhwAFBLnh/uploaded-1798476513225-sj5w7snj.png",
   foundedYear: "2024",
   copyright: "© 2026 CEFABEX INNOVATIONS. All rights reserved.",
+};
+
+export const FOUNDER = {
+  name: "Fathima Rahna R",
+  role: "Founder & Managing Director",
+  focus: "Business Development & Operations",
+  photoSrc:
+    "https://storage.googleapis.com/webild/users/user_3O5kXIYlxvcRU0AG7VqhwAFBLnh/uploaded-1798476513226-c12nf8v3.jpg",
+  photoAlt: "Fathima Rahna R, Founder & Managing Director at CEFABEX INNOVATIONS",
 };
 
 export const NAV_ITEMS: NavItem[] = [
@@ -455,9 +473,9 @@ export const JOURNEY: JourneyStage[] = [
   {
     step: "01",
     era: "2024",
-    title: "Foundation by S. Kamalesh",
+    title: "Foundation of CEFABEX INNOVATIONS",
     description:
-      "CEFABEX INNOVATIONS was founded in 2024 by S. Kamalesh with a clear mission: turn ambitious technical ideas into reliable, real-world systems across software, hardware, and design.",
+      "CEFABEX INNOVATIONS was established in 2024 with a clear mission: turn ambitious technical ideas into reliable, real-world systems across software, hardware, and design.",
   },
   {
     step: "02",
@@ -504,7 +522,7 @@ export const JOURNEY: JourneyStage[] = [
 ];
 
 export const TEAM: TeamMember[] = [
-  { name: "S. Kamalesh", role: "Founder & CEO", initials: "SK", focus: "Strategy & Leadership" },
+  { name: "S. Kamalesh", role: "Technology & Innovation Lead", initials: "SK", focus: "Technology & Innovation" },
   { name: "Siva Sai", role: "CTO", initials: "SS", focus: "Systems Architecture" },
   { name: "Naresh Kumar", role: "AI & ML", initials: "NK", focus: "Machine Learning & Research" },
   { name: "Sanjay Karthik", role: "AI & ML", initials: "SK", focus: "Applied AI & Modeling" },
@@ -540,54 +558,81 @@ export const VALUES = [
 export const APPROACH_STEPS: ApproachStep[] = [
   {
     number: "01",
-    title: "Discover",
+    title: "Understand the Need",
     description:
-      "We map objectives, users, technical constraints, and domain requirements—turning rough concepts into a clear, scoped execution plan.",
-    outputs: ["Requirements alignment", "Technical feasibility", "Project roadmap"],
+      "We clarify objectives, users, technical constraints, and real-world context—turning raw ideas into a well-defined problem statement and clear plan.",
+    outputs: ["Discovery & goal alignment", "Technical feasibility", "Scoped roadmap"],
   },
   {
     number: "02",
-    title: "Design",
+    title: "Build the Solution",
     description:
-      "We architect the system structure—pairing minimalist interface design, clean data models, and hardware or brand blueprints before building.",
-    outputs: ["Information architecture", "UI & system design", "Hardware / AI blueprint"],
+      "We design and engineer the system with disciplined structure—uniting clean interfaces, reliable software, connected hardware, or cohesive branding.",
+    outputs: ["System & UI architecture", "End-to-end engineering", "Quality verification"],
   },
   {
     number: "03",
-    title: "Deliver",
+    title: "Create the Impact",
     description:
-      "We engineer, test, document, and deploy the finished solution with structured handover so your team can operate and scale with confidence.",
-    outputs: ["Production build", "Quality verification", "Launch & handover"],
+      "We launch, document, and hand over a dependable solution built to operate smoothly, strengthen credibility, and support lasting growth.",
+    outputs: ["Deployment & launch", "Clear documentation", "Measurable readiness"],
   },
 ];
 
 export const AUDIENCES: AudienceItem[] = [
   {
     number: "01",
-    title: "Startups",
+    title: "Startups & Entrepreneurs",
     description:
-      "Validate concepts and launch with credible digital products, sharp brand foundations, and scalable architectures built right the first time.",
-    engagements: ["MVP web & app engineering", "Brand identity & launch presence", "IoT/AI prototype development"],
-    linkLabel: "Start Your Build",
+      "Turn early concepts into credible digital products, sharp brand foundations, and scalable architectures ready for launch.",
+    engagements: ["MVP web & app engineering", "Brand identity & launch presence", "Prototype development"],
+    linkLabel: "Start Your Project",
     linkTo: "/contact",
   },
   {
     number: "02",
-    title: "Businesses",
+    title: "Small & Medium Businesses",
     description:
-      "Modernize operations and elevate market presence with disciplined corporate websites, commerce platforms, workflow software, and digital reach.",
-    engagements: ["Corporate & e-commerce websites", "Custom operational applications", "Digital marketing & brand systems"],
+      "Strengthen market presence and streamline operations with fast websites, commerce storefronts, workflow apps, and digital reach.",
+    engagements: ["Corporate & e-commerce websites", "Custom operational apps", "Digital marketing & branding"],
     linkLabel: "Explore Services",
     linkTo: "/services",
   },
   {
     number: "03",
-    title: "Institutions & Students",
+    title: "Educational Institutions",
     description:
-      "Support research outcomes, technical demonstrations, and career readiness through IoT/AI builds, IEEE formatting, and ATS-ready resumes.",
-    engagements: ["IoT, robotics & AI research builds", "IEEE paper structuring", "ATS resume engineering"],
+      "Support technical programs, institutional platforms, and research initiatives with disciplined software, IoT, AI, and documentation.",
+    engagements: ["Institutional web platforms", "IoT & AI lab solutions", "IEEE paper formatting"],
+    linkLabel: "Explore Services",
+    linkTo: "/services",
+  },
+  {
+    number: "04",
+    title: "Students & Innovators",
+    description:
+      "Move technical concepts from idea to demonstration with hands-on IoT/AI builds, structured IEEE papers, and ATS-ready resumes.",
+    engagements: ["IoT, robotics & AI builds", "IEEE technical documentation", "ATS resume engineering"],
     linkLabel: "View Portfolio",
     linkTo: "/portfolio",
+  },
+  {
+    number: "05",
+    title: "Event Organizers",
+    description:
+      "Deliver clear digital touchpoints for registrations, schedules, queue flows, and visual communication across conferences and programs.",
+    engagements: ["Event websites & microsites", "Queue & registration apps", "Digital campaign creatives"],
+    linkLabel: "Start Your Project",
+    linkTo: "/contact",
+  },
+  {
+    number: "06",
+    title: "Organizations Seeking Digital Transformation",
+    description:
+      "Modernize legacy processes with connected software, applied AI workflows, cohesive brand systems, and maintainable web architecture.",
+    engagements: ["Workflow digitization", "Applied AI & IoT integration", "Platform modernization"],
+    linkLabel: "Explore Services",
+    linkTo: "/services",
   },
 ];
 
