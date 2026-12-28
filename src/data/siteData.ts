@@ -139,8 +139,8 @@ export const SERVICES: ServiceItem[] = [
     ],
     idealFor: ["Startups", "Businesses", "Institutions"],
     relatedProjectSlugs: ["enterprise-ecommerce", "corporate-websites"],
-    imageSrc: "photo://minimalist monochrome modern architectural concrete facade geometric lines",
-    imageAlt: "Minimalist monochrome architectural concrete facade representing structured web engineering",
+    imageSrc: "https://img.b2bpic.net/free-photo/monochromatic-urban-minimal-landscape_23-2151012366.jpg",
+    imageAlt: "Monochromatic urban minimal landscape",
   },
   {
     slug: "application-development",
@@ -169,8 +169,8 @@ export const SERVICES: ServiceItem[] = [
     ],
     idealFor: ["Startups", "Businesses", "Institutions"],
     relatedProjectSlugs: ["queue-management-app", "registered-trees"],
-    imageSrc: "photo://minimalist black and white studio desk laptop clean architecture workspace",
-    imageAlt: "Clean minimalist monochrome workspace with laptop for application engineering",
+    imageSrc: "https://img.b2bpic.net/free-photo/cozy-workplace-with-laptop_23-2147833274.jpg",
+    imageAlt: "Cozy workplace with laptop",
   },
   {
     slug: "iot-ai-solutions",
@@ -199,8 +199,8 @@ export const SERVICES: ServiceItem[] = [
     ],
     idealFor: ["Startups", "Businesses", "Institutions & Students"],
     relatedProjectSlugs: ["iot-autonomous-rover", "smart-walking-stick"],
-    imageSrc: "photo://abstract monochrome electronic circuit board hardware engineering macro",
-    imageAlt: "Abstract black and white macro view of precision electronic hardware and circuitry",
+    imageSrc: "https://img.b2bpic.net/free-photo/flat-lay-circuit-board-close-up_23-2149174363.jpg",
+    imageAlt: "Flat lay circuit board close-up",
   },
   {
     slug: "digital-marketing-branding",
@@ -229,8 +229,8 @@ export const SERVICES: ServiceItem[] = [
     ],
     idealFor: ["Startups", "Businesses"],
     relatedProjectSlugs: ["brand-identity-digital-marketing", "corporate-websites"],
-    imageSrc: "photo://minimalist black and white design studio typography layout grid paper",
-    imageAlt: "Monochrome design studio desk showing structured visual identity layouts",
+    imageSrc: "https://img.b2bpic.net/free-photo/minimalist-interior-design_23-2148605170.jpg",
+    imageAlt: "Minimalist interior design",
   },
   {
     slug: "ieee-ats-resume-services",
@@ -259,8 +259,8 @@ export const SERVICES: ServiceItem[] = [
     ],
     idealFor: ["Institutions & Students", "Startups"],
     relatedProjectSlugs: ["ieee-ats-resumes"],
-    imageSrc: "photo://minimalist monochrome open notebook architectural drafting pen light shadow",
-    imageAlt: "Minimalist black and white technical desk with crisp structured documentation",
+    imageSrc: "https://img.b2bpic.net/free-photo/blank-grid-patterned-notebook-page-with-stationary_53876-165407.jpg",
+    imageAlt: "Blank grid patterned notebook page with stationary",
   },
 ];
 
@@ -285,8 +285,8 @@ export const PROJECTS: CaseStudy[] = [
     ],
     domains: ["Application Development", "Workflow Systems", "UI/UX Architecture"],
     featured: true,
-    imageSrc: "photo://minimalist black and white modern lobby architecture geometric light shadow",
-    imageAlt: "Minimalist monochrome modern lobby architecture representing orderly queue flow",
+    imageSrc: "https://img.b2bpic.net/free-photo/modern-clean-interior-design_23-2151929380.jpg",
+    imageAlt: "Modern and clean interior design",
   },
   {
     slug: "iot-autonomous-rover",
@@ -308,8 +308,8 @@ export const PROJECTS: CaseStudy[] = [
     ],
     domains: ["IoT Engineering", "Embedded Firmware", "Autonomous Robotics"],
     featured: true,
-    imageSrc: "photo://abstract monochrome robotics mechanical engineering hardware structure",
-    imageAlt: "Abstract black and white close-up of precision robotics and mechanical hardware",
+    imageSrc: "https://img.b2bpic.net/free-photo/close-up-ferromagnetic-metal_23-2148253627.jpg",
+    imageAlt: "Close-up ferromagnetic metal",
   },
   {
     slug: "smart-walking-stick",
@@ -331,8 +331,8 @@ export const PROJECTS: CaseStudy[] = [
     ],
     domains: ["Assistive IoT", "Sensor Systems", "Human-Centered Hardware"],
     featured: true,
-    imageSrc: "photo://minimalist monochrome industrial product design prototype geometric shadow",
-    imageAlt: "Monochrome minimalist industrial hardware prototype under architectural lighting",
+    imageSrc: "https://img.b2bpic.net/free-photo/silver-aesthetic-wallpaper-with-hair-clips_23-2149871680.jpg",
+    imageAlt: "Silver aesthetic wallpaper with hair clips",
   },
   {
     slug: "registered-trees",
@@ -354,8 +354,8 @@ export const PROJECTS: CaseStudy[] = [
     ],
     domains: ["Application Development", "Environmental Tech", "Data Architecture"],
     featured: true,
-    imageSrc: "photo://minimalist black and white architectural courtyard tree shadows concrete",
-    imageAlt: "Minimalist black and white courtyard with tree shadows against clean concrete",
+    imageSrc: "https://img.b2bpic.net/free-photo/window-wall-with-shadows_181624-128.jpg",
+    imageAlt: "Window on a wall with shadows",
   },
   {
     slug: "enterprise-ecommerce",
@@ -377,8 +377,8 @@ export const PROJECTS: CaseStudy[] = [
     ],
     domains: ["Website Development", "E-Commerce", "Frontend Engineering"],
     featured: true,
-    imageSrc: "photo://minimalist monochrome modern architectural retail showroom interior",
-    imageAlt: "Minimalist monochrome modern architectural interior representing global e-commerce",
+    imageSrc: "https://img.b2bpic.net/free-photo/vertical-low-angle-shot-high-rise-triangular-building_181624-2914.jpg",
+    imageAlt: "Vertical low angle shot of a high rise triangular building",
   },
   {
     slug: "corporate-websites",
@@ -400,8 +400,8 @@ export const PROJECTS: CaseStudy[] = [
     ],
     domains: ["Website Development", "Corporate Design", "Information Architecture"],
     featured: false,
-    imageSrc: "photo://minimalist black and white glass office tower architecture upward view",
-    imageAlt: "Monochrome minimalist glass office building representing corporate web engineering",
+    imageSrc: "https://img.b2bpic.net/free-photo/beautiful-architecture-window-building-pattern_1203-2435.jpg",
+    imageAlt: "Beautiful architecture window building pattern",
   },
   {
     slug: "brand-identity-digital-marketing",
@@ -423,8 +423,8 @@ export const PROJECTS: CaseStudy[] = [
     ],
     domains: ["Branding", "Graphic Design", "Digital Marketing"],
     featured: false,
-    imageSrc: "photo://minimalist black and white creative studio editorial grid monochrome",
-    imageAlt: "Minimalist black and white creative studio workspace with clean layout grids",
+    imageSrc: "https://img.b2bpic.net/free-photo/photo-metal-texture-pattern_58702-13581.jpg",
+    imageAlt: "Photo of metal texture pattern",
   },
   {
     slug: "ieee-ats-resumes",
@@ -446,8 +446,8 @@ export const PROJECTS: CaseStudy[] = [
     ],
     domains: ["IEEE Documentation", "ATS Resume Design", "Career Readiness"],
     featured: false,
-    imageSrc: "photo://minimalist monochrome architectural desk paper geometric light lines",
-    imageAlt: "Minimalist monochrome architectural desk with crisp paper documents in geometric light",
+    imageSrc: "https://img.b2bpic.net/free-photo/high-angle-papers-with-leaves-shadow_23-2148838817.jpg",
+    imageAlt: "High angle of papers with leaves shadow",
   },
 ];
 
@@ -609,8 +609,8 @@ export const INSIGHTS: InsightArticle[] = [
       "Clear information hierarchy reduces friction for decision-makers.",
       "Clean component separation supports long-term scalability.",
     ],
-    imageSrc: "photo://minimalist monochrome architectural hallway geometry light",
-    imageAlt: "Minimalist black and white architectural hallway with crisp geometry",
+    imageSrc: "https://img.b2bpic.net/free-photo/3d-rendering-black-white-background_23-2150498680.jpg",
+    imageAlt: "3d rendering of black and white background",
   },
   {
     slug: "designing-ecommerce-for-clarity-and-conversion",
@@ -628,8 +628,8 @@ export const INSIGHTS: InsightArticle[] = [
       "Keep navigation shallow and category labels intuitive.",
       "Streamline checkout to the essential fields and clear confirmation states.",
     ],
-    imageSrc: "photo://minimalist black and white modern architectural storefront facade",
-    imageAlt: "Minimalist black and white storefront facade representing clean commerce design",
+    imageSrc: "https://img.b2bpic.net/free-photo/monochromatic-urban-minimal-landscape_23-2151012378.jpg",
+    imageAlt: "Monochromatic urban minimal landscape",
   },
   {
     slug: "bridging-sensors-and-software-in-iot",
@@ -647,8 +647,8 @@ export const INSIGHTS: InsightArticle[] = [
       "Design safe offline and fallback states for physical hardware.",
       "Keep operator and user feedback immediate and unambiguous.",
     ],
-    imageSrc: "photo://abstract black and white geometric metal grid technology structure",
-    imageAlt: "Abstract monochrome geometric hardware structure representing IoT systems",
+    imageSrc: "https://img.b2bpic.net/free-photo/geometrically-patterned-fabric_53876-90085.jpg",
+    imageAlt: "Geometrically patterned fabric",
   },
   {
     slug: "from-research-concept-to-applied-ai-prototype",
@@ -666,8 +666,8 @@ export const INSIGHTS: InsightArticle[] = [
       "Build reproducible evaluation pipelines from day one.",
       "Pair model outputs with clear human-readable interfaces.",
     ],
-    imageSrc: "photo://minimalist monochrome abstract light waves dark background architecture",
-    imageAlt: "Minimalist monochrome abstract light forms suggesting applied AI modeling",
+    imageSrc: "https://img.b2bpic.net/free-photo/abstract-flow-background_1048-6604.jpg",
+    imageAlt: "Abstract flow background",
   },
   {
     slug: "why-monochrome-restraint-builds-brand-authority",
@@ -685,8 +685,8 @@ export const INSIGHTS: InsightArticle[] = [
       "Use whitespace intentionally to sharpen message hierarchy.",
       "Document simple visual rules every team member can follow.",
     ],
-    imageSrc: "photo://minimalist black and white brutalist architectural shadow composition",
-    imageAlt: "Minimalist black and white architectural shadow composition representing brand restraint",
+    imageSrc: "https://img.b2bpic.net/free-photo/window-that-lights-up-room_1160-386.jpg",
+    imageAlt: "Window that lights up a room",
   },
   {
     slug: "aligning-brand-identity-with-digital-marketing",
@@ -704,8 +704,8 @@ export const INSIGHTS: InsightArticle[] = [
       "Build repeatable design templates for steady publishing.",
       "Lead digital messaging with clear outcomes and capabilities.",
     ],
-    imageSrc: "photo://minimalist monochrome modern office meeting room glass architecture",
-    imageAlt: "Minimalist black and white architectural workspace representing strategic alignment",
+    imageSrc: "https://img.b2bpic.net/free-photo/empty-photo-frames-table-interior-design_23-2149454946.jpg",
+    imageAlt: "Empty photo frames on table interior design",
   },
   {
     slug: "structuring-an-ats-ready-technical-resume",
@@ -723,8 +723,8 @@ export const INSIGHTS: InsightArticle[] = [
       "Use standard section headings and crisp action-oriented bullets.",
       "Tailor technical skill groupings directly to the target role.",
     ],
-    imageSrc: "photo://minimalist black and white desk notebook pen clean overhead",
-    imageAlt: "Minimalist black and white overhead view of desk and notebook for resume structuring",
+    imageSrc: "https://img.b2bpic.net/free-photo/open-spiral-notepad-surrounded-with-stationeries-apple-smart-watch-office-desk_23-2148178636.jpg",
+    imageAlt: "An open spiral notepad surrounded with stationeries,apple and smart watch on office desk",
   },
   {
     slug: "preparing-ieee-papers-with-editorial-precision",
@@ -742,8 +742,8 @@ export const INSIGHTS: InsightArticle[] = [
       "Ensure diagrams and charts remain sharp in monochrome print.",
       "Verify citation numbering and reference completeness before submission.",
     ],
-    imageSrc: "photo://minimalist black and white library architecture clean geometric lines",
-    imageAlt: "Minimalist black and white library interior representing academic research precision",
+    imageSrc: "https://img.b2bpic.net/free-photo/3d-rendering-black-white-background_23-2150498685.jpg",
+    imageAlt: "3d rendering of black and white background",
   },
 ];
 
@@ -751,11 +751,11 @@ export const PORTFOLIO_CATEGORIES: PortfolioCategory[] = ["All", "Web", "Apps", 
 export const INSIGHT_CATEGORIES: InsightCategory[] = ["All", "Web", "AI/IoT", "Branding", "Careers"];
 
 export const HERO_IMAGE = {
-  src: "photo://minimalist black and white modern architectural building concrete sky clean geometry",
-  alt: "Minimalist black and white modern concrete architecture symbolizing precision and scale",
+  src: "https://img.b2bpic.net/free-photo/greyscale-clouds-reflection-building_422131-25.jpg",
+  alt: "Greyscale clouds reflection in a building",
 };
 
 export const ABOUT_HERO_IMAGE = {
-  src: "photo://minimalist monochrome modern corporate architecture interior atrium light shadow",
-  alt: "Monochrome minimalist corporate architectural atrium bathed in natural light",
+  src: "https://img.b2bpic.net/free-photo/having-short-rest-with-coffee_1098-17055.jpg",
+  alt: "Having short rest with coffee",
 };
