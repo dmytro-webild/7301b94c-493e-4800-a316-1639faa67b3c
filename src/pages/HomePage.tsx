@@ -5,7 +5,7 @@ import ServicesIndustryTiles from "@/components/sections/features/ServicesIndust
 import CtaPlusBand from "@/components/sections/statement/CtaPlusBand";
 import ProcessDottedSteps from "@/components/sections/features/ProcessDottedSteps";
 import MetricsRingPanel from "@/components/sections/metrics/MetricsRingPanel";
-import TestimonialDeepCoverflow from "@/components/sections/testimonial/TestimonialDeepCoverflow";
+import TeamSpotlightGrid from "@/components/sections/team/TeamSpotlightGrid";
 import ContactVisitColumns from "@/components/sections/contact/ContactVisitColumns";
 import LoaderHairlineColumnsMedia from "@/components/loaders/LoaderHairlineColumnsMedia";
 
@@ -243,47 +243,52 @@ export default function HomePage() {
         />
       </div>
 
-      <div id="testimonial" data-webild-section="TestimonialDeepCoverflow" data-webild-section-id="TestimonialDeepCoverflow-1" data-section="testimonial">
-        <TestimonialDeepCoverflow
-          title="Trusted by engineering and product leaders"
-          description="Partners across software, robotics, and enterprise platforms on shipping with Cefabex."
-          items={[
+      <div id="team" data-webild-section="TeamSpotlightGrid" data-webild-section-id="TeamSpotlightGrid-1" data-section="team">
+        <TeamSpotlightGrid
+          label="Our team"
+          title="The people behind Cefabex"
+          description="Engineering, hardware, AI, and operations working together to turn ambitious briefs into reliable systems."
+          founder={{
+            badge: "Founder",
+            name: "Fathima Rahna R",
+            role: "Founder & Managing Director",
+            focusLabel: "Focus",
+            focus: "Business Development & Operations",
+            imageSrc: "https://storage.googleapis.com/webild/users/user_3O5kXIYlxvcRU0AG7VqhwAFBLnh/uploaded-1798629157178-mks1safc.jpg",
+            imageAlt: "Fathima Rahna R, Founder and Managing Director of Cefabex Innovations",
+            objectPosition: "50% 15%"
+          }}
+          members={[
             {
-              name: "Natalie Henderson",
-              role: "Technical Director",
-              quote: "Cefabex Innovations delivered our hardware integration and web platform ahead of schedule, handling complex R&D with precision.",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-smiling-blonde-businesswoman-formal-dressed-standing-with-crossed-arms-isolated-dark-textured-background_613910-18164.jpg",
-              imageAlt: "Portrait of a smiling blonde businesswoman formal dressed standing with crossed arms. Isolated on a dark textured background."
+              name: "Team Member",
+              role: "Cefabex Innovations",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3O5kXIYlxvcRU0AG7VqhwAFBLnh/uploaded-1798629157175-ro48et0p.jpg",
+              imageAlt: "Cefabex Innovations team member in a navy suit outdoors",
+              objectPosition: "50% 26%"
             },
             {
-              name: "Jordan Sullivan",
-              role: "Operations Head, Retail",
-              quote: "Our queue management app cut waiting hall congestion within days and launched right on our target date.",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-stylish-male-with-tattoo-his-face-dressed-jacket-grey-background_613910-1476.jpg",
-              imageAlt: "Portrait of a stylish male with tattoo on his face, dressed in a jacket over grey background."
+              name: "Team Member",
+              role: "Cefabex Innovations",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3O5kXIYlxvcRU0AG7VqhwAFBLnh/uploaded-1798629157176-km3022k0.jpg",
+              imageAlt: "Cefabex Innovations team member in a white embroidered top",
+              objectPosition: "50% 14%"
             },
             {
-              name: "Chloe Ramirez",
-              role: "Conservation Lead",
-              quote: "The registered trees platform gave our field team a reliable map archive that worked smoothly across every region.",
-              imageSrc: "https://img.b2bpic.net/free-photo/woman-affectionated-with-work-computer_329181-10982.jpg",
-              imageAlt: "Woman affectionated with work on computer\n"
-            },
-            {
-              name: "James Price",
-              role: "Hardware Program Lead",
-              quote: "From the robotic arm rover to the smart walking stick prototype, their build quality matched strict lab standards.",
-              imageSrc: "https://img.b2bpic.net/free-photo/portrait-bearded-black-man-with-crossed-arms-wearing-wool-suit_613910-1866.jpg",
-              imageAlt: "Portrait of bearded black man with crossed arms wearing a wool suit."
-            },
-            {
-              name: "Abigail Coleman",
-              role: "Digital Brand Manager",
-              quote: "Cefabex rebuilt our web presence and brand system with sharp typography and clear structure that earned instant trust.",
-              imageSrc: "https://img.b2bpic.net/free-photo/young-woman-with-tablet-looking-camera_23-2147779631.jpg",
-              imageAlt: "Young woman with tablet looking at camera"
+              name: "Team Member",
+              role: "Cefabex Innovations",
+              imageSrc: "https://storage.googleapis.com/webild/users/user_3O5kXIYlxvcRU0AG7VqhwAFBLnh/uploaded-1798629157177-xuq1ru66.jpg",
+              imageAlt: "Cefabex Innovations team member wearing glasses in a black blazer",
+              objectPosition: "50% 10%"
             }
           ]}
+          groupPhoto={{
+            label: "Core team",
+            title: "One multidisciplinary team from brief to launch",
+            description: "Software engineers, embedded hardware builders, AI specialists, and digital strategists collaborating across every Cefabex build.",
+            imageSrc: "https://storage.googleapis.com/webild/users/user_3O5kXIYlxvcRU0AG7VqhwAFBLnh/uploaded-1798629157177-szwsg5d1.jpg",
+            imageAlt: "Three Cefabex Innovations team members in navy blazers seated together",
+            objectPosition: "50% 50%"
+          }}
         />
       </div>
 
