@@ -20,10 +20,10 @@ export default function ServicesPage() {
                 "Community management & reporting",
                 "Reels, stories & campaign planning"
               ],
-              imageSrc: "photo://social media content planning on smartphone and laptop",
-              imageAlt: "Social media content planning on a smartphone and laptop",
+              imageSrc: "https://img.b2bpic.net/free-photo/casually-dressed-unrecognizable-man-using-smartphone-work-office_1098-20449.jpg",
+              imageAlt: "person planning social media on smartphone",
               stripPhotos: [
-                { src: "photo://social media content planning on smartphone and laptop", ratio: 1.25 },
+                { src: "https://img.b2bpic.net/free-photo/handsome-bearded-male-drinks-coffee-while-using-laptop-cafe_613910-11988.jpg", ratio: 1.25 },
                 { src: "https://img.b2bpic.net/free-photo/high-angle-hands-holding-smartphone_23-2150671595.jpg", ratio: 1.1 },
                 { src: "https://img.b2bpic.net/free-photo/digital-tablet-online-learning_53876-97299.jpg?_wi=2", ratio: 1.2 },
                 { src: "https://img.b2bpic.net/free-photo/modern-touch-screen-cell-phone-window-sill_23-2148041867.jpg", ratio: 0.95 }
@@ -38,12 +38,12 @@ export default function ServicesPage() {
                 "Marketing decks & social creatives",
                 "Print, packaging & digital assets"
               ],
-              imageSrc: "photo://graphic designer working on brand identity palette",
-              imageAlt: "Graphic designer working on a brand identity color palette",
+              imageSrc: "https://img.b2bpic.net/free-photo/male-graphic-designer-with-graphics-tablet_1170-851.jpg",
+              imageAlt: "graphic designer choosing color palette",
               stripPhotos: [
-                { src: "photo://graphic designer working on brand identity palette", ratio: 1.25 },
+                { src: "https://img.b2bpic.net/free-photo/still-life-fashion-designer-s-office_23-2150543679.jpg", ratio: 1.25 },
                 { src: "https://img.b2bpic.net/free-photo/architect-working-house-project-light-table_23-2147953426.jpg", ratio: 1.2 },
-                { src: "photo://minimal branding stationery mockup on clean desk", ratio: 1.15 },
+                { src: "https://img.b2bpic.net/free-photo/kraft-paper-office-supplies_23-2147788356.jpg", ratio: 1.15 },
                 { src: "https://img.b2bpic.net/free-photo/work-space-laptop-blank-screen-wooden-table_93675-128557.jpg", ratio: 1.3 }
               ],
               href: "/contact"
@@ -56,11 +56,11 @@ export default function ServicesPage() {
                 "Motion graphics & short-form edits",
                 "Product demos & campaign cuts"
               ],
-              imageSrc: "photo://video editor timeline workstation in studio lighting",
-              imageAlt: "Video editing timeline workstation in moody studio lighting",
+              imageSrc: "https://img.b2bpic.net/free-photo/videographer-operating-computer-editing-systems-equipment_482257-121749.jpg",
+              imageAlt: "video editor working at studio workstation",
               stripPhotos: [
-                { src: "photo://video editor timeline workstation in studio lighting", ratio: 1.3 },
-                { src: "photo://filmmaker color grading video footage on monitor", ratio: 1.2 },
+                { src: "https://img.b2bpic.net/free-photo/videographer-recording-tutorial-using-smartphone-selfie-camera-talking-about-elevating-video-quality-with-skillful-editing-techniques-influencer-films-post-production-guide-with-phone-pov-shot_482257-73772.jpg", ratio: 1.3 },
+                { src: "https://img.b2bpic.net/free-photo/african-american-it-expert-using-ai-technology-generate-realistic-images-from-text-prompts-young_482257-135651.jpg", ratio: 1.2 },
                 { src: "https://img.b2bpic.net/free-photo/high-angle-man-working-late-night_23-2150280982.jpg?_wi=1", ratio: 1.15 },
                 { src: "https://img.b2bpic.net/free-photo/geometric-abstract-background-technology-concept-connecting-dots-design_53876-153353.jpg", ratio: 1.0 }
               ],
@@ -74,10 +74,10 @@ export default function ServicesPage() {
                 "Instagram & Facebook ad funnels",
                 "Audience testing & budget pacing"
               ],
-              imageSrc: "photo://digital advertising campaign dashboard on laptop screen",
-              imageAlt: "Digital advertising campaign dashboard displayed on a laptop screen",
+              imageSrc: "https://img.b2bpic.net/free-photo/vacant-table-with-computer-research_482257-119212.jpg",
+              imageAlt: "digital advertising dashboard on laptop screen",
               stripPhotos: [
-                { src: "photo://digital advertising campaign dashboard on laptop screen", ratio: 1.25 },
+                { src: "https://img.b2bpic.net/free-photo/laptop-with-growing-charts-office-desk_23-2152020635.jpg", ratio: 1.25 },
                 { src: "https://img.b2bpic.net/free-photo/laptop-with-pie-charts-it-other-papers_1232-1190.jpg", ratio: 1.3 },
                 { src: "https://img.b2bpic.net/free-photo/businessman-presenting-invisible-hologram-projecting-from-tablet-advanced-technology_53876-105191.jpg", ratio: 1.2 },
                 { src: "https://img.b2bpic.net/free-photo/close-up-hand-using-trackpad_23-2148975585.jpg", ratio: 1.05 }
@@ -92,10 +92,10 @@ export default function ServicesPage() {
                 "Keyword tracking & search insights",
                 "Analytics dashboards & monthly reviews"
               ],
-              imageSrc: "photo://seo analytics charts and growth report on monitor",
-              imageAlt: "SEO analytics charts and traffic growth report on a monitor",
+              imageSrc: "https://img.b2bpic.net/free-photo/woman-listening-businessman-office_482257-119431.jpg",
+              imageAlt: "seo analytics charts on computer monitor",
               stripPhotos: [
-                { src: "photo://seo analytics charts and growth report on monitor", ratio: 1.25 },
+                { src: "https://img.b2bpic.net/free-photo/close-up-laptop-running-data-insights-empty-dark-office-late-night_482257-130090.jpg", ratio: 1.25 },
                 { src: "https://img.b2bpic.net/free-photo/laptop-with-pie-charts-it-other-papers_1232-1190.jpg", ratio: 1.2 },
                 { src: "https://img.b2bpic.net/free-photo/digital-tablet-online-learning_53876-97299.jpg?_wi=2", ratio: 1.15 },
                 { src: "https://img.b2bpic.net/free-photo/high-angle-man-working-late-night_23-2150280982.jpg?_wi=1", ratio: 1.3 }
@@ -128,10 +128,10 @@ export default function ServicesPage() {
                 "Inventory, billing & CRM integration",
                 "Real-time operational dashboards"
               ],
-              imageSrc: "photo://enterprise software workflow dashboard on desktop display",
-              imageAlt: "Enterprise resource planning software dashboard on a desktop display",
+              imageSrc: "https://img.b2bpic.net/free-photo/close-up-woman-sitting-office-desk-solving-tasks-job-shift_482257-126625.jpg",
+              imageAlt: "enterprise software workflow on desktop display",
               stripPhotos: [
-                { src: "photo://enterprise software workflow dashboard on desktop display", ratio: 1.3 },
+                { src: "https://img.b2bpic.net/free-photo/financial-broker-analyzing-stock-trade-market-computer-using-exchange-hedge-fund-statistics-create-investment-profit-entrepreneur-working-with-forex-real-time-sales-trend-handheld-shot_482257-40951.jpg", ratio: 1.3 },
                 { src: "https://img.b2bpic.net/free-photo/geometric-abstract-background-technology-concept-connecting-dots-design_53876-153353.jpg", ratio: 1.25 },
                 { src: "https://img.b2bpic.net/free-photo/programming-background-with-html_23-2150038852.jpg", ratio: 1.2 },
                 { src: "https://img.b2bpic.net/free-photo/businessman-presenting-invisible-hologram-projecting-from-tablet-advanced-technology_53876-105191.jpg", ratio: 1.1 }
