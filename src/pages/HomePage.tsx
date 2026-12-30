@@ -56,7 +56,7 @@ export default function HomePage() {
             },
             {
               title: "IoT Robotic Rover",
-              imageSrc: "https://img.b2bpic.net/free-photo/robot-style-car-with-joystick_140725-9002.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/robot-style-car-with-joystick_140725-9002.jpg?_wi=2",
               imageAlt: "Robot style car with joystick"
             },
             {
@@ -81,7 +81,7 @@ export default function HomePage() {
             text: "Explore services",
             href: "#services"
           }}
-          imageSrc="https://img.b2bpic.net/free-photo/side-view-businesswoman-walking-up-stairs_23-2148725187.jpg"
+          imageSrc="https://img.b2bpic.net/free-photo/side-view-businesswoman-walking-up-stairs_23-2148725187.jpg?_wi=2"
           imageAlt="Side view businesswoman walking up the stairs"
         />
       </div>
