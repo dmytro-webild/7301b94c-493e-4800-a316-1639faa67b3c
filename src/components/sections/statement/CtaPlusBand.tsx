@@ -2,7 +2,7 @@ import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import MaskedLineReveal from "@/components/animation/MaskedLineReveal";
+import HighlightMarkerReveal from "@/components/library/osmo/text/HighlightMarkerReveal";
 import HydraArrowPill from "@/components/kit/HydraArrowPill";
 import { useKitMotion } from "@/components/kit/kitMotion";
 
@@ -70,7 +70,12 @@ const CtaPlusBand = ({
               </motion.p>
             </motion.div>
           )}
-          <MaskedLineReveal tag="h2" text={title} delay={0.15} className="mx-auto max-w-[15em] text-balance text-[length:var(--text-h2)] leading-[1.15]" />
+          <HighlightMarkerReveal
+            tag="h2"
+            text={title}
+            color="var(--deep)"
+            className="mx-auto max-w-[15em] text-balance text-center text-[length:var(--text-h2)] leading-[1.15]"
+          />
           {(primaryButton || secondaryButton) && (
             <motion.div
               initial={reduce ? false : { opacity: 0, y: 16 }}

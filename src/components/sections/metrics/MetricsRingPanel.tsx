@@ -2,6 +2,7 @@ import { useRef } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
+import HighlightMarkerReveal from "@/components/library/osmo/text/HighlightMarkerReveal";
 import MakroCounter from "@/components/kit/MakroCounter";
 import { useKitMotion } from "@/components/kit/kitMotion";
 
@@ -69,7 +70,13 @@ const MetricsRingPanel = ({ title = "Our numbers", items = DEFAULT_ITEMS, ariaLa
               variants={{ closed: { y: "110%" }, open: { y: "0%", transition: { duration: kit.base, ease: kit.ease, delay: 0.5 } } }}
               className="flex items-center gap-[0.75rem]"
             >
-              <h2 className="text-balance text-[length:var(--text-h2)] leading-[1.1] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]">{title}</h2>
+              <HighlightMarkerReveal
+                tag="h2"
+                text={title}
+                delay={0.5}
+                color="var(--deep)"
+                className="text-balance text-[length:var(--text-h2)] leading-[1.1] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
+              />
               <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className="size-[calc(var(--text-h2)*0.9)] shrink-0 rotate-90 lg:rotate-0">
                 <path d="M4 12h16M13 5l7 7-7 7" />
               </svg>

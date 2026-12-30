@@ -2,7 +2,7 @@ import { useRef } from "react";
 import { motion, useInView, useReducedMotion } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import MaskedLineReveal from "@/components/animation/MaskedLineReveal";
+import HighlightMarkerReveal from "@/components/library/osmo/text/HighlightMarkerReveal";
 import { useImageReady, useKitMotion } from "@/components/kit/kitMotion";
 import { MotionMedia } from "@/components/kit/Media";
 
@@ -157,12 +157,10 @@ const TeamSpotlightGrid = ({
               </motion.div>
             )}
             {title && (
-              <MaskedLineReveal
+              <HighlightMarkerReveal
                 tag="h2"
                 text={title}
-                stagger={0.05}
-                duration={kit.base}
-                ease={kit.ease}
+                color="var(--primary)"
                 className="max-w-[16em] text-balance text-[length:var(--text-h2)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
               />
             )}

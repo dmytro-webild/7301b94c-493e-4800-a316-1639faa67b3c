@@ -1,46 +1,50 @@
 import { Outlet } from "react-router-dom";
-import NavbarBoxLinks from "@/components/navbars/NavbarBoxLinks";
+import FloodRevealNav from "@/components/showcase/FloodRevealNav";
 import FooterLimeWordmark from "@/components/sections/footer/FooterLimeWordmark";
 
 export default function Layout() {
   return (
     <div className="relative isolate min-h-svh flex flex-col bg-background text-foreground" data-button="solid" data-card="default" data-pattern="none">
       <header data-webild-section="Header">
-        <NavbarBoxLinks
-          brand="CEFABEX INNOVATIONS"
-          navItems={[
+        <FloodRevealNav
+          brandName="CEFABEX INNOVATIONS"
+          homeHref="#hero"
+          sections={[
             {
-              name: "Home",
-              href: "#hero"
+              label: "Studio",
+              imageSrc: "https://img.b2bpic.net/free-photo/side-view-businesswoman-walking-up-stairs_23-2148725187.jpg",
+              imagePosition: "50% 30%",
+              links: [
+                { label: "Home", href: "#hero" },
+                { label: "About", href: "#about" },
+                { label: "Achievements", href: "#metrics" },
+                { label: "Team", href: "#team" },
+              ],
             },
             {
-              name: "About",
-              href: "#about"
+              label: "Work",
+              imageSrc: "https://img.b2bpic.net/free-photo/robot-style-car-with-joystick_140725-9002.jpg",
+              imagePosition: "50% 50%",
+              links: [
+                { label: "Services", href: "#services" },
+                { label: "Portfolio", href: "#gallery" },
+                { label: "Process", href: "#process" },
+              ],
             },
             {
-              name: "Services",
-              href: "#services"
+              label: "Connect",
+              imageSrc: "https://img.b2bpic.net/free-photo/digital-tablet-online-learning_53876-97299.jpg?_wi=1",
+              imagePosition: "50% 50%",
+              links: [
+                { label: "Contact", href: "#contact-visit-columns" },
+                { label: "Instagram", href: "https://instagram.com/cefabex.cfb" },
+                { label: "YouTube", href: "https://youtube.com/@cefabex" },
+              ],
             },
-            {
-              name: "Portfolio",
-              href: "#gallery"
-            },
-            {
-              name: "Process",
-              href: "#process"
-            },
-            {
-              name: "Achievements",
-              href: "#metrics"
-            },
-            {
-              name: "Team",
-              href: "#team"
-            }
           ]}
-          primaryButton={{
-            text: "Start Your Project",
-            href: "#contact-visit-columns"
+          cta={{
+            label: "Start Your Project",
+            href: "#contact-visit-columns",
           }}
           introDelay={1.7}
         />
@@ -73,7 +77,7 @@ export default function Layout() {
                 },
                 {
                   text: "Portfolio",
-                  href: "#cta"
+                  href: "#gallery"
                 },
                 {
                   text: "Process",

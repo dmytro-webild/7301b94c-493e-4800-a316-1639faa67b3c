@@ -2,7 +2,7 @@ import { useRef } from "react";
 import { motion, useInView, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import MaskedLineReveal from "@/components/animation/MaskedLineReveal";
+import HighlightMarkerReveal from "@/components/library/osmo/text/HighlightMarkerReveal";
 import { useImageReady, useKitMotion } from "@/components/kit/kitMotion";
 import { MotionMedia } from "@/components/kit/Media";
 
@@ -149,13 +149,11 @@ const ProcessDottedSteps = ({
               </motion.p>
             </motion.div>
           )}
-          <MaskedLineReveal
+          <HighlightMarkerReveal
             text={title}
             tag="h2"
-            stagger={0.04}
-            duration={kit.base}
-            delay={0.1}
-            className="mx-auto max-w-[16em] text-balance text-[length:var(--text-h2)] leading-[1.1] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
+            color="var(--primary)"
+            className="mx-auto max-w-[16em] text-balance text-center text-[length:var(--text-h2)] leading-[1.1] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
           />
           {description && (
             <motion.p

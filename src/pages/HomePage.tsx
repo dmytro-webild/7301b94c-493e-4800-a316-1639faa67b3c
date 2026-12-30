@@ -101,6 +101,13 @@ export default function HomePage() {
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/work-space-laptop-blank-screen-wooden-table_93675-128557.jpg",
               imageAlt: "Work space laptop blank screen on wooden table",
+              stripPhotos: [
+                { src: "https://img.b2bpic.net/free-photo/work-space-laptop-blank-screen-wooden-table_93675-128557.jpg", ratio: 1.3 },
+                { src: "https://img.b2bpic.net/free-photo/close-up-hand-using-trackpad_23-2148975585.jpg", ratio: 1.15 },
+                { src: "https://img.b2bpic.net/free-photo/modern-touch-screen-cell-phone-window-sill_23-2148041867.jpg", ratio: 0.9 },
+                { src: "https://img.b2bpic.net/free-photo/programming-background-with-html_23-2150038852.jpg", ratio: 1.25 },
+                { src: "https://img.b2bpic.net/free-photo/high-angle-hands-holding-smartphone_23-2150671595.jpg", ratio: 1.1 }
+              ],
               href: "#contact-visit-columns"
             },
             {
@@ -113,6 +120,13 @@ export default function HomePage() {
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/geometric-abstract-background-technology-concept-connecting-dots-design_53876-153353.jpg",
               imageAlt: "abstract technology network of dots",
+              stripPhotos: [
+                { src: "https://img.b2bpic.net/free-photo/geometric-abstract-background-technology-concept-connecting-dots-design_53876-153353.jpg", ratio: 1.25 },
+                { src: "https://img.b2bpic.net/free-photo/robot-style-car-with-joystick_140725-9002.jpg", ratio: 1.2 },
+                { src: "https://img.b2bpic.net/free-photo/engineer-looking-circuit-board-through-magnifying-glass_181624-27585.jpg", ratio: 1.0 },
+                { src: "https://img.b2bpic.net/free-photo/elderly-woman-walking-park_23-2149401699.jpg", ratio: 1.15 },
+                { src: "https://img.b2bpic.net/free-photo/close-up-laptop-bush_1098-1766.jpg", ratio: 1.3 }
+              ],
               href: "#contact-visit-columns"
             },
             {
@@ -125,6 +139,12 @@ export default function HomePage() {
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/digital-tablet-online-learning_53876-97299.jpg?_wi=2",
               imageAlt: "digital tablet showing global data",
+              stripPhotos: [
+                { src: "https://img.b2bpic.net/free-photo/digital-tablet-online-learning_53876-97299.jpg?_wi=2", ratio: 1.2 },
+                { src: "https://img.b2bpic.net/free-photo/businessman-presenting-invisible-hologram-projecting-from-tablet-advanced-technology_53876-105191.jpg", ratio: 1.3 },
+                { src: "https://img.b2bpic.net/free-photo/side-view-businesswoman-walking-up-stairs_23-2148725187.jpg", ratio: 0.9 },
+                { src: "https://img.b2bpic.net/free-photo/architect-working-house-project-light-table_23-2147953426.jpg", ratio: 1.25 }
+              ],
               href: "#contact-visit-columns"
             },
             {
@@ -137,6 +157,12 @@ export default function HomePage() {
               ],
               imageSrc: "https://img.b2bpic.net/free-photo/high-angle-man-working-late-night_23-2150280982.jpg?_wi=1",
               imageAlt: "High angle man working late at night",
+              stripPhotos: [
+                { src: "https://img.b2bpic.net/free-photo/high-angle-man-working-late-night_23-2150280982.jpg?_wi=1", ratio: 1.2 },
+                { src: "https://img.b2bpic.net/free-photo/laptop-with-pie-charts-it-other-papers_1232-1190.jpg", ratio: 1.3 },
+                { src: "https://img.b2bpic.net/free-photo/work-space-laptop-blank-screen-wooden-table_93675-128557.jpg", ratio: 1.0 },
+                { src: "https://img.b2bpic.net/free-photo/couple-hearts-diamond-rings-marriage-concept_53876-133717.jpg", ratio: 1.25 }
+              ],
               href: "#contact-visit-columns"
             }
           ]}
