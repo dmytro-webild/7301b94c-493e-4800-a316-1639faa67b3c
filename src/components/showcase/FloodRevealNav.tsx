@@ -1,8 +1,10 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { useLocation } from "react-router-dom";
 import gsap from "gsap";
 import { motion, useReducedMotion } from "motion/react";
+import SmartLink from "@/components/kit/SmartLink";
 
 export type FloodSection = {
   label: string;
@@ -26,7 +28,7 @@ const EASE_OUT = [0.19, 1, 0.22, 1] as const;
 const FloodRevealNav = ({
   sections,
   cta,
-  homeHref = "#hero",
+  homeHref = "/",
   brandName,
   introDelay = 0,
   className = "",
@@ -34,6 +36,7 @@ const FloodRevealNav = ({
 }: FloodRevealNavProps) => {
   const rootRef = useRef<HTMLElement>(null);
   const reduce = useReducedMotion();
+  const { pathname } = useLocation();
 
   useEffect(() => {
     const root = rootRef.current;
@@ -292,7 +295,7 @@ const FloodRevealNav = ({
         <div className="relative z-[1] flex h-[var(--bar-height)] items-center justify-between gap-2">
           <div className="flex min-w-0 flex-1 items-center">
             {brandName ? (
-              <a
+              <SmartLink
                 href={homeHref}
                 data-close
                 className="ml-2 flex h-10 min-w-0 items-center rounded-full no-underline [transition:color_var(--tone)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current lg:ml-3"
@@ -300,9 +303,9 @@ const FloodRevealNav = ({
                 <p className="m-0 truncate whitespace-nowrap font-[family-name:var(--font-heading)] text-[length:var(--text-small)] font-medium leading-none tracking-[-0.03em] lg:text-[length:var(--text-body)]">
                   {brandName}
                 </p>
-              </a>
+              </SmartLink>
             ) : (
-              <a
+              <SmartLink
                 href={homeHref}
                 data-close
                 aria-label="Home"
@@ -312,7 +315,7 @@ const FloodRevealNav = ({
                   <circle cx="12" cy="12" r="9" />
                   <path d="M7 15.5 15.5 7M9.5 18.5 18.5 9.5" />
                 </svg>
-              </a>
+              </SmartLink>
             )}
           </div>
           <div className="flex shrink-0 items-center gap-0.5 max-[879px]:mr-0.5">
@@ -342,7 +345,7 @@ const FloodRevealNav = ({
           </div>
           <div className="hidden flex-1 justify-end lg:flex">
             {cta && (
-              <a
+              <SmartLink
                 href={cta.href}
                 data-close
                 className="group/cta inline-flex h-10 items-center rounded-full bg-primary px-[1.125rem] font-[family-name:var(--font-body)] text-[length:var(--text-small)] leading-[1.2] text-primary-foreground [transition:background-color_var(--tone),color_var(--tone)] group-data-[open=true]/fl:bg-[var(--surface-3)] group-data-[open=true]/fl:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-current"
@@ -358,7 +361,7 @@ const FloodRevealNav = ({
                     {cta.label}
                   </p>
                 </div>
-              </a>
+              </SmartLink>
             )}
           </div>
         </div>
@@ -388,19 +391,23 @@ const FloodRevealNav = ({
                 className="absolute inset-0 bg-[radial-gradient(ellipse_80%_85%_at_0%_100%,rgba(0,0,0,0.84)_0%,rgba(0,0,0,0.72)_38%,rgba(0,0,0,0.42)_68%,rgba(0,0,0,0)_100%),linear-gradient(to_bottom,rgba(0,0,0,0.6)_0,rgba(0,0,0,0.4)_56px,rgba(0,0,0,0)_148px),linear-gradient(to_top,rgba(0,0,0,0.58),rgba(0,0,0,0)_70%)]"
               />
               <div data-links className="relative flex flex-none flex-col [@media(hover:hover)]:[&:has(a:hover)_a:not(:hover)_p]:opacity-40">
-                {section.links.map((link, linkIndex) => (
-                  <a
-                    key={link.label}
-                    href={link.href}
-                    data-close
-                    style={{ "--i": linkIndex + 1 } as React.CSSProperties}
-                    className="group/lk relative block overflow-hidden rounded-[var(--radius-card)] px-3 font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[1.2] tracking-[var(--heading-tracking)] opacity-0 transition-opacity duration-[280ms] ease-out before:absolute before:left-3 before:top-1/2 before:h-0.5 before:w-[0.45em] before:origin-left before:-translate-y-1/2 before:scale-x-0 before:bg-current before:transition-transform before:duration-500 before:ease-[cubic-bezier(0.19,1,0.22,1)] before:content-[''] focus-visible:-outline-offset-2 focus-visible:outline-white focus-visible:before:scale-x-100 group-data-[open=true]/fl:opacity-100 group-data-[open=true]/fl:[transition-delay:calc((var(--i)-1)*36ms)] [@media(hover:hover)]:hover:before:scale-x-100"
-                  >
-                    <p className="m-0 block py-1 transition-[transform,opacity] duration-[500ms,200ms] ease-[cubic-bezier(0.19,1,0.22,1),ease] group-focus-visible/lk:translate-x-[0.7em] [@media(hover:hover)]:group-hover/lk:translate-x-[0.7em]">
-                      {link.label}
-                    </p>
-                  </a>
-                ))}
+                {section.links.map((link, linkIndex) => {
+                  const isActive = link.href === pathname;
+                  return (
+                    <SmartLink
+                      key={link.label}
+                      href={link.href}
+                      data-close
+                      aria-current={isActive ? "page" : undefined}
+                      style={{ "--i": linkIndex + 1 } as React.CSSProperties}
+                      className={`group/lk relative block overflow-hidden rounded-[var(--radius-card)] px-3 font-[family-name:var(--font-heading)] text-[length:var(--text-h3)] leading-[1.2] tracking-[var(--heading-tracking)] opacity-0 transition-opacity duration-[280ms] ease-out before:absolute before:left-3 before:top-1/2 before:h-0.5 before:w-[0.45em] before:origin-left before:-translate-y-1/2 before:bg-current before:transition-transform before:duration-500 before:ease-[cubic-bezier(0.19,1,0.22,1)] before:content-[''] focus-visible:-outline-offset-2 focus-visible:outline-white focus-visible:before:scale-x-100 group-data-[open=true]/fl:opacity-100 group-data-[open=true]/fl:[transition-delay:calc((var(--i)-1)*36ms)] [@media(hover:hover)]:hover:before:scale-x-100 ${isActive ? "before:scale-x-100" : "before:scale-x-0"}`}
+                    >
+                      <p className={`m-0 block py-1 transition-[transform,opacity] duration-[500ms,200ms] ease-[cubic-bezier(0.19,1,0.22,1),ease] group-focus-visible/lk:translate-x-[0.7em] [@media(hover:hover)]:group-hover/lk:translate-x-[0.7em] ${isActive ? "translate-x-[0.7em]" : ""}`}>
+                        {link.label}
+                      </p>
+                    </SmartLink>
+                  );
+                })}
               </div>
             </div>
           ))}

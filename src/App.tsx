@@ -1,26 +1,26 @@
-import { Component, lazy, Suspense, useEffect, type ErrorInfo, type ReactNode } from 'react'
+import { Component, Suspense, useEffect, type ComponentType, type ErrorInfo, type ReactNode } from 'react'
 import { Routes, Route, Navigate } from 'react-router-dom'
 import { ReactLenis } from 'lenis/react'
 import { routes } from './routes'
 import Layout from './components/Layout'
 import { reportRenderStatus } from './components/kit/renderStatus'
+import HomePage from './pages/HomePage'
+import AboutPage from './pages/AboutPage'
+import ServicesPage from './pages/ServicesPage'
+import SolutionsPage from './pages/SolutionsPage'
+import ProjectsPage from './pages/ProjectsPage'
+import ContactPage from './pages/ContactPage'
 
-const pages = import.meta.glob('./pages/*.tsx')
-
-function getPageComponent(pageFile: string) {
-  const key = `./pages/${pageFile}.tsx`
-  const loader = pages[key]
-  if (!loader) return null
-  return lazy(loader as () => Promise<{ default: React.ComponentType }>)
+const PAGE_COMPONENTS: Record<string, ComponentType> = {
+  HomePage,
+  AboutPage,
+  ServicesPage,
+  SolutionsPage,
+  ProjectsPage,
+  ContactPage,
 }
 
 // ─── Render-state probe ────────────────────────────────────────────────────
-// After every HMR (and on first mount) the iframe reports back to a Vite
-// dev-only middleware whether the page actually rendered. Bob-AI reads the
-// resulting file from inside the sandbox after each commit and uses it to
-// detect "blank preview" / "React threw on mount" failures that escape the
-// pre-commit gate (esbuild + tsc see only static errors). Sandbox-only —
-// public deploys never iframe themselves so the probe stays silent.
 const RENDER_PROBE_DELAY_MS = 1500
 const RENDER_PROBE_MIN_TEXT_LEN = 30
 
@@ -114,10 +114,6 @@ function useRenderProbe() {
   }, [])
 }
 
-// Selection bridge: Alt+click on a `[data-webild-section]` block posts the
-// section name to the parent (Webild editor) so the next /edit request can
-// be scoped surgically. Sandbox-only — the Webild editor is the parent;
-// public visitors hitting the deployed site never trigger this.
 function useWebildSelectionBridge() {
   useEffect(() => {
     if (typeof window === 'undefined') return
@@ -143,12 +139,6 @@ function useWebildSelectionBridge() {
   }, [])
 }
 
-// Open external links in a new tab. Generated content (and AI edits) frequently
-// add raw `<a href="https://other-site">` anchors; without this they'd navigate
-// the user's own site away in the same tab. A capture-phase delegate sets
-// target/rel on any cross-origin http(s) anchor right before navigation, so the
-// browser opens it in a new tab. Same-origin links and in-page anchors are left
-// untouched; CTAs routed through useButtonClick already handle this themselves.
 function useExternalLinksNewTab() {
   useEffect(() => {
     if (typeof document === 'undefined') return
@@ -191,7 +181,7 @@ function App() {
           <Routes>
             <Route element={<Layout />}>
               {routes.map((route) => {
-                const Page = getPageComponent(route.pageFile)
+                const Page = PAGE_COMPONENTS[route.pageFile]
                 if (!Page) return null
                 return <Route key={route.path} path={route.path} element={<Page />} />
               })}
