@@ -32,6 +32,10 @@ export default function Layout() {
             {
               name: "Achievements",
               href: "#metrics"
+            },
+            {
+              name: "Team",
+              href: "#team"
             }
           ]}
           primaryButton={{
@@ -78,6 +82,10 @@ export default function Layout() {
                 {
                   text: "Achievements",
                   href: "#metrics"
+                },
+                {
+                  text: "Team",
+                  href: "#team"
                 },
                 {
                   text: "Contact",
