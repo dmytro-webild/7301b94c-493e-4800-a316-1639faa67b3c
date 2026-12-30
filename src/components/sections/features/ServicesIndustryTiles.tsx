@@ -24,6 +24,8 @@ type ServicesIndustryTilesProps = {
   description?: string;
   items?: Industry[];
   linkText?: string;
+  headingTag?: "h1" | "h2";
+  immediateHeading?: boolean;
   ariaLabel?: string;
   className?: string;
 };
@@ -36,6 +38,8 @@ const ServicesIndustryTiles = ({
   description,
   items = [],
   linkText = "Enquire now",
+  headingTag = "h2",
+  immediateHeading = false,
   ariaLabel,
   className,
 }: ServicesIndustryTilesProps) => {
@@ -88,8 +92,9 @@ const ServicesIndustryTiles = ({
               )}
               {title && (
                 <HighlightMarkerReveal
-                  tag="h2"
+                  tag={headingTag}
                   text={title}
+                  immediate={immediateHeading}
                   color="var(--primary)"
                   className="max-w-[14em] text-balance text-[length:var(--text-h2)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
                 />
@@ -118,14 +123,21 @@ const ServicesIndustryTiles = ({
 
       {hasDetails && (
         <ul className="mx-auto mt-[clamp(2rem,4vw,4rem)] grid w-[var(--container)] grid-cols-1 gap-[0.5rem] md:grid-cols-2 xl:grid-cols-4">
-          {items.map((item, index) => (
+          {items.map((item, index) => {
+            const isLastOdd = index === items.length - 1 && items.length % 2 === 1;
+            const spansXl = index === items.length - 1 && items.length % 4 === 3;
+            return (
             <motion.li
               key={item.title}
               initial={reduce ? false : { opacity: 0, y: "1.25rem" }}
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, margin: "0px 0px -8% 0px" }}
               transition={{ duration: kit.base, ease: kit.ease, delay: (index % 4) * 0.06 }}
-              className="kit-card flex flex-col justify-between gap-[1.5rem] border border-border p-[1.5rem]"
+              className={cn(
+                "kit-card flex flex-col justify-between gap-[1.5rem] border border-border p-[1.5rem]",
+                isLastOdd && "md:col-span-2",
+                spansXl && "xl:col-span-2",
+              )}
             >
               <div className="flex flex-col gap-[0.75rem]">
                 <div className="flex items-baseline justify-between gap-[0.75rem]">
@@ -156,7 +168,8 @@ const ServicesIndustryTiles = ({
                 {item.href && <HydraArrowPill text={linkText} href={item.href} tone="deep" className="self-start" />}
               </div>
             </motion.li>
-          ))}
+          );
+          })}
         </ul>
       )}
     </section>

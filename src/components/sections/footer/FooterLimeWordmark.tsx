@@ -4,6 +4,7 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import MaskedLineReveal from "@/components/animation/MaskedLineReveal";
 import HydraArrowPill from "@/components/kit/HydraArrowPill";
+import SmartLink from "@/components/kit/SmartLink";
 import { useKitMotion } from "@/components/kit/kitMotion";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
@@ -95,9 +96,9 @@ const FooterLimeWordmark = ({
                 <ul className="flex flex-col gap-1">
                   {column.links.map((link) => (
                     <li key={link.text}>
-                      <a href={link.href ?? "#"} className="whitespace-nowrap text-[length:var(--text-body)] leading-[1.35] tracking-[-0.03em] transition-opacity hover:opacity-70">
+                      <SmartLink href={link.href ?? "#"} className="whitespace-nowrap text-[length:var(--text-body)] leading-[1.35] tracking-[-0.03em] transition-opacity hover:opacity-70">
                         {link.text}
-                      </a>
+                      </SmartLink>
                     </li>
                   ))}
                 </ul>

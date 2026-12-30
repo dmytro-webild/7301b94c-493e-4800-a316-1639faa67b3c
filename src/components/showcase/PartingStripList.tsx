@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
+import SmartLink from "@/components/kit/SmartLink";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -437,7 +438,7 @@ const PartingStripList = ({ items, ariaLabel = "Services", className }: PartingS
               )}
             >
               {item.href ? (
-                <a
+                <SmartLink
                   ref={(el) => {
                     wordRefs.current[i] = el;
                   }}
@@ -445,7 +446,7 @@ const PartingStripList = ({ items, ariaLabel = "Services", className }: PartingS
                   className="inline-block cursor-pointer px-3 text-foreground opacity-[0.2] outline-none transition-opacity duration-[450ms] data-[on]:opacity-100 focus-visible:underline focus-visible:decoration-2 focus-visible:underline-offset-[0.15em]"
                 >
                   {item.label}
-                </a>
+                </SmartLink>
               ) : (
                 <p
                   ref={(el) => {
