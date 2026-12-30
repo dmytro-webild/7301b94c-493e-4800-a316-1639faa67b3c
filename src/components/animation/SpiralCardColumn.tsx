@@ -7,6 +7,7 @@ import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import Media from "@/components/kit/Media";
+import SmartLink from "@/components/kit/SmartLink";
 
 gsap.registerPlugin(Observer, ScrollTrigger);
 
@@ -277,7 +278,7 @@ const SpiralCardColumn = ({
               )}
             >
               {item.href ? (
-                <a
+                <SmartLink
                   href={item.href}
                   draggable={false}
                   tabIndex={index >= items.length ? -1 : undefined}
@@ -287,7 +288,7 @@ const SpiralCardColumn = ({
                   className={cardClasses}
                 >
                   {cardInner}
-                </a>
+                </SmartLink>
               ) : (
                 <div className={cardClasses}>{cardInner}</div>
               )}

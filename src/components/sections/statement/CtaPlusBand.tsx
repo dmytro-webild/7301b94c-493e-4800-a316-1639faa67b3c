@@ -4,6 +4,7 @@ import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
 import HighlightMarkerReveal from "@/components/library/osmo/text/HighlightMarkerReveal";
 import HydraArrowPill from "@/components/kit/HydraArrowPill";
+import SmartLink from "@/components/kit/SmartLink";
 import { useKitMotion } from "@/components/kit/kitMotion";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
@@ -86,9 +87,9 @@ const CtaPlusBand = ({
             >
               {primaryButton && <HydraArrowPill text={primaryButton.text} href={primaryButton.href} tone="deep" />}
               {secondaryButton && (
-                <a href={secondaryButton.href ?? "#"} className="btn-link text-accent-foreground">
+                <SmartLink href={secondaryButton.href ?? "#"} className="btn-link text-accent-foreground">
                   <p className="m-0">{secondaryButton.text}</p>
-                </a>
+                </SmartLink>
               )}
             </motion.div>
           )}
