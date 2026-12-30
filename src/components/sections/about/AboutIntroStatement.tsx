@@ -5,7 +5,7 @@ import { twMerge } from "tailwind-merge";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import HydraArrowPill from "@/components/kit/HydraArrowPill";
 import ImageScrollParallax from "@/components/animation/ImageScrollParallax";
-import MaskedLineReveal from "@/components/animation/MaskedLineReveal";
+import HighlightMarkerReveal from "@/components/library/osmo/text/HighlightMarkerReveal";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
 
@@ -63,12 +63,11 @@ const AboutIntroStatement = ({
           </motion.div>
         )}
         {title && (
-          <MaskedLineReveal
+          <HighlightMarkerReveal
             tag="h2"
             text={title}
-            stagger={0.06}
-            duration={kit.base}
-            ease={kit.ease}
+            stagger={75}
+            color="var(--primary)"
             className="max-w-[24em] text-balance text-[length:clamp(1.75rem,1.2rem+1.6vw,2.75rem)] leading-[1.2] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
           />
         )}

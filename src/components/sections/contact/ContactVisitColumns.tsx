@@ -2,7 +2,7 @@ import { useId, useRef, useState } from "react";
 import { motion, useReducedMotion, useScroll, useTransform } from "motion/react";
 import { clsx, type ClassValue } from "clsx";
 import { twMerge } from "tailwind-merge";
-import MaskedLineReveal from "@/components/animation/MaskedLineReveal";
+import HighlightMarkerReveal from "@/components/library/osmo/text/HighlightMarkerReveal";
 import { useKitMotion } from "@/components/kit/kitMotion";
 import { useSiteForm } from "@/components/kit/submitForm";
 import { directionsHref, emailHref, filledHours, phoneHref, todayKey, type VisitDetails } from "@/components/kit/visitDetails";
@@ -112,12 +112,10 @@ const ContactVisitColumns = ({
                   </motion.p>
                 </motion.div>
               )}
-              <MaskedLineReveal
+              <HighlightMarkerReveal
                 tag="h2"
                 text={title}
-                stagger={0.06}
-                duration={kit.base}
-                ease={kit.ease}
+                color="var(--primary)"
                 className="max-w-[14em] text-balance text-[length:var(--text-h2)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
               />
             </div>
