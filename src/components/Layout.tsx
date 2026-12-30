@@ -12,7 +12,7 @@ export default function Layout() {
           sections={[
             {
               label: "Studio",
-              imageSrc: "https://img.b2bpic.net/free-photo/side-view-businesswoman-walking-up-stairs_23-2148725187.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/side-view-businesswoman-walking-up-stairs_23-2148725187.jpg?_wi=1",
               imagePosition: "50% 30%",
               links: [
                 { label: "Home", href: "#hero" },
@@ -23,7 +23,7 @@ export default function Layout() {
             },
             {
               label: "Work",
-              imageSrc: "https://img.b2bpic.net/free-photo/robot-style-car-with-joystick_140725-9002.jpg",
+              imageSrc: "https://img.b2bpic.net/free-photo/robot-style-car-with-joystick_140725-9002.jpg?_wi=1",
               imagePosition: "50% 50%",
               links: [
                 { label: "Services", href: "#services" },
