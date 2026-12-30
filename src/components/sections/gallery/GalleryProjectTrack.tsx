@@ -4,7 +4,6 @@ import { twMerge } from "tailwind-merge";
 import SpiralCardColumn from "@/components/animation/SpiralCardColumn";
 import HighlightMarkerReveal from "@/components/library/osmo/text/HighlightMarkerReveal";
 import HydraArrowPill from "@/components/kit/HydraArrowPill";
-import SmartLink from "@/components/kit/SmartLink";
 import { useKitMotion } from "@/components/kit/kitMotion";
 
 const cn = (...inputs: ClassValue[]) => twMerge(clsx(inputs));
@@ -16,8 +15,6 @@ type GalleryProjectTrackProps = {
   items?: Project[];
   hoverLabel?: string;
   button?: { text: string; href: string };
-  headingTag?: "h1" | "h2";
-  immediateHeading?: boolean;
   ariaLabel?: string;
   className?: string;
 };
@@ -27,9 +24,7 @@ const pad = (value: number) => String(value).padStart(2, "0");
 const GalleryProjectTrack = ({
   title = "Selected Projects",
   items = [],
-  button = { text: "Start a project", href: "/contact" },
-  headingTag = "h2",
-  immediateHeading = false,
+  button = { text: "Start a project", href: "#contact-visit-columns" },
   ariaLabel,
   className,
 }: GalleryProjectTrackProps) => {
@@ -45,8 +40,7 @@ const GalleryProjectTrack = ({
       <div className="mx-auto flex w-[var(--container)] flex-col items-start gap-[1.25rem] lg:flex-row lg:items-end lg:justify-between">
         <HighlightMarkerReveal
           text={title}
-          tag={headingTag}
-          immediate={immediateHeading}
+          tag="h2"
           color="var(--primary)"
           className="max-w-[14em] text-balance text-[length:var(--text-h2)] leading-[1.1] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
         />
@@ -86,12 +80,12 @@ const GalleryProjectTrack = ({
               className="flex items-baseline justify-between gap-[1rem] border-b border-border py-[0.875rem] sm:odd:pr-[1.5rem] lg:pr-[1.5rem]"
             >
               {item.href ? (
-                <SmartLink
+                <a
                   href={item.href}
                   className="text-balance font-[family-name:var(--font-body)] text-[length:var(--text-body)] leading-[1.35] tracking-[-0.02em] text-foreground transition-opacity hover:opacity-60"
                 >
                   {item.title}
-                </SmartLink>
+                </a>
               ) : (
                 <p className="m-0 text-balance font-[family-name:var(--font-body)] text-[length:var(--text-body)] leading-[1.35] tracking-[-0.02em] text-foreground">
                   {item.title}

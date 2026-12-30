@@ -27,8 +27,6 @@ type ContactVisitColumnsProps = VisitDetails & {
   sentText?: string;
   sendingText?: string;
   errorText?: string;
-  headingTag?: "h1" | "h2";
-  immediateHeading?: boolean;
   ariaLabel?: string;
   className?: string;
 };
@@ -68,8 +66,6 @@ const ContactVisitColumns = ({
   sentText = "Thanks, we will be in touch",
   sendingText = "Sending...",
   errorText = "Not sent, please try again",
-  headingTag = "h2",
-  immediateHeading = false,
   ariaLabel,
   className,
 }: ContactVisitColumnsProps) => {
@@ -117,9 +113,8 @@ const ContactVisitColumns = ({
                 </motion.div>
               )}
               <HighlightMarkerReveal
-                tag={headingTag}
+                tag="h2"
                 text={title}
-                immediate={immediateHeading}
                 color="var(--primary)"
                 className="max-w-[14em] text-balance text-[length:var(--text-h2)] leading-[var(--heading-leading)] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
               />

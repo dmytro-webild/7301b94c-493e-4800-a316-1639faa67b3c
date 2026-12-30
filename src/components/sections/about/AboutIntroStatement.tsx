@@ -15,8 +15,6 @@ type AboutIntroStatementProps = {
   button?: { text: string; href: string };
   imageSrc?: string;
   imageAlt?: string;
-  headingTag?: "h1" | "h2";
-  immediateHeading?: boolean;
   ariaLabel?: string;
   className?: string;
 };
@@ -30,8 +28,6 @@ const AboutIntroStatement = ({
   button = { text: "Learn more", href: "#about" },
   imageSrc = "https://images.pexels.com/photos/433308/pexels-photo-433308.jpeg?auto=compress&cs=tinysrgb&w=1600",
   imageAlt = "",
-  headingTag = "h2",
-  immediateHeading = false,
   ariaLabel,
   className,
 }: AboutIntroStatementProps) => {
@@ -68,9 +64,8 @@ const AboutIntroStatement = ({
         )}
         {title && (
           <HighlightMarkerReveal
-            tag={headingTag}
+            tag="h2"
             text={title}
-            immediate={immediateHeading}
             stagger={75}
             color="var(--primary)"
             className="max-w-[24em] text-balance text-[length:clamp(1.75rem,1.2rem+1.6vw,2.75rem)] leading-[1.2] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"

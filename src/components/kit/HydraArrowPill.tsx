@@ -1,5 +1,3 @@
-import SmartLink from "@/components/kit/SmartLink";
-
 type HydraArrowPillProps = {
   text: string;
   href?: string;
@@ -10,7 +8,7 @@ type HydraArrowPillProps = {
 const HydraArrowPill = ({ text, href = "#", tone = "lime", className = "" }: HydraArrowPillProps) => {
   const button = tone === "lime" ? "btn-primary" : "btn-secondary";
   return (
-    <SmartLink href={href} className={`btn-pair group inline-flex items-center gap-[2px] rounded-full ${className}`}>
+    <a href={href} className={`btn-pair group inline-flex items-center gap-[2px] rounded-full ${className}`}>
       <div className={button}>
         <p className="btn-label">{text}</p>
       </div>
@@ -19,7 +17,7 @@ const HydraArrowPill = ({ text, href = "#", tone = "lime", className = "" }: Hyd
           <path d="M4.5 11.5l7-7M5.5 4.5h6v6" />
         </svg>
       </div>
-    </SmartLink>
+    </a>
   );
 };
 

@@ -15,8 +15,6 @@ type ProcessDottedStepsProps = {
   title?: string;
   description?: string;
   items?: Step[];
-  headingTag?: "h1" | "h2";
-  immediateHeading?: boolean;
   ariaLabel?: string;
   className?: string;
 };
@@ -122,8 +120,6 @@ const ProcessDottedSteps = ({
   title = "From first audit to a running plant",
   description = "One team takes your site from energy audit to a plant that runs itself, with a fixed price and one point of contact.",
   items = DEFAULT_ITEMS,
-  headingTag = "h2",
-  immediateHeading = false,
   ariaLabel,
   className,
 }: ProcessDottedStepsProps) => {
@@ -155,8 +151,7 @@ const ProcessDottedSteps = ({
           )}
           <HighlightMarkerReveal
             text={title}
-            tag={headingTag}
-            immediate={immediateHeading}
+            tag="h2"
             color="var(--primary)"
             className="mx-auto max-w-[16em] text-balance text-center text-[length:var(--text-h2)] leading-[1.1] tracking-[var(--heading-tracking)] [font-family:var(--font-heading)] [font-weight:var(--heading-weight)] [overflow-wrap:anywhere]"
           />
